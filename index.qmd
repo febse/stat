@@ -12,6 +12,7 @@
 
 - [Discrete Distributions](https://www.desmos.com/calculator/lycu7bigmc)
 - [Binomial Distribution](https://www.desmos.com/calculator/2pqw3sbemn)
+- [Insurance Game](https://www.desmos.com/calculator/fiyo9fbafj)
 
 ## Notebooks
 
