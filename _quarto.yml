@@ -19,6 +19,7 @@ book:
     - 04-D-Law-Of-Large-Numbers.ipynb
     - 04-F-Insurance-Pricing.ipynb
     - 04-E-Kidney-Cancer-Counties.ipynb
+    - 06-Continuous-Distributions.ipynb
     - 07-Estimation.ipynb
     - 99-Videos.ipynb
     - references.qmd
