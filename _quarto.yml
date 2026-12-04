@@ -24,6 +24,9 @@ book:
     - 99-Videos.ipynb
     - references.qmd
 
+  appendices:
+    - A-01-Two-Faces-of-e.ipynb
+
 bibliography: references.bib
 
 format:
