@@ -30,7 +30,6 @@ Course notebooks will be linked here as they are added. Each notebook can be ope
 - [04-D-Law-Of-Large-Numbers](https://colab.research.google.com/github/febse/stat/blob/main/04-D-Law-Of-Large-Numbers.ipynb)
 - [05-Bi-variate-Discrete-Distributions](https://colab.research.google.com/github/febse/stat/blob/main/05-Bi-variate-Discrete-Distributions.ipynb)
 
-
 ## Schedule
 
 - Wed 09:30-11:45 in room 215k
