@@ -16,6 +16,7 @@ OUTPUT = "99-Videos.ipynb"
 
 VIDEO = re.compile(r"\{\{<\s*video\s+(\S+?)(?:\s[^>]*)?>\}\}")
 HEADING = re.compile(r"^\s{0,3}(#{1,6})\s+(.*?)\s*#*\s*$")
+DIV_OPENING = re.compile(r"^:{3,}\s*[^\s:]")
 EXPLICIT_ID = re.compile(r"\s*\{[^}]*?#([\w:.-]+)[^}]*\}\s*$")
 
 
@@ -48,8 +49,8 @@ def find_videos(path):
         previous = ""
         for line in text.splitlines():
             match = HEADING.match(line)
-            # A heading right after a ":::{...}" line is a callout title, not a section.
-            if match and not previous.startswith(":::"):
+            # A heading right after an opening ":::{...}" line is a callout title, not a section.
+            if match and not DIV_OPENING.match(previous):
                 heading = match.group(2)
                 explicit = EXPLICIT_ID.search(heading)
                 if explicit:
