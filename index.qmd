@@ -29,7 +29,10 @@ Course notebooks will be linked here as they are added. Each notebook can be ope
 - [04-B-Important-Discrete-Distributions](https://colab.research.google.com/github/febse/stat/blob/main/04-B-Important-Discrete-Distributions.ipynb)
 - [04-C-Convolution](https://colab.research.google.com/github/febse/stat/blob/main/04-C-Convolution.ipynb)
 - [04-D-Law-Of-Large-Numbers](https://colab.research.google.com/github/febse/stat/blob/main/04-D-Law-Of-Large-Numbers.ipynb)
-- [05-Bi-variate-Discrete-Distributions](https://colab.research.google.com/github/febse/stat/blob/main/05-Bi-variate-Discrete-Distributions.ipynb)
+- [04-F-Insurance-Pricing](https://colab.research.google.com/github/febse/stat/blob/main/04-F-Insurance-Pricing.ipynb)
+- [06-Continuous-Distributions](https://colab.research.google.com/github/febse/stat/blob/main/06-Continuous-Distributions.ipynb)
+- [07-Estimation](https://colab.research.google.com/github/febse/stat/blob/main/07-Estimation.ipynb)
+- [A-01-Two-Faces-of-e](https://colab.research.google.com/github/febse/stat/blob/main/A-01-Two-Faces-of-e.ipynb)
 
 ## Schedule
 
