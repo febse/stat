@@ -47,6 +47,8 @@ def find_videos(path):
             continue
         source = cell["source"]
         text = source if isinstance(source, str) else "".join(source)
+        # Join shortcodes that are written over several lines.
+        text = re.sub(r"\{\{<.*?>\}\}", lambda m: " ".join(m.group(0).split()), text, flags=re.S)
         previous = ""
         for line in text.splitlines():
             match = HEADING.match(line)
