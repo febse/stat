@@ -75,6 +75,10 @@ __pycache__/
 /venv/
 
 /exam/
+
+# Quarto extensions, installed from quarto-extensions.txt
+/_extensions/
+
 **/*.quarto_ipynb
 site_libs
 claude_sandbox.sh

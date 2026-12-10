@@ -1,7 +1,8 @@
 """Collect all videos used in the notebooks listed in _quarto.yml and write
 them to a single notebook (also listed in _quarto.yml).
 
-Videos are found as Quarto ``{{< video path >}}`` shortcodes in markdown cells.
+Videos are found as ``{{< video path >}}`` and ``{{< cfvideo id >}}`` shortcodes
+in markdown cells.
 Each video is listed under the heading of the notebook it comes from, together
 with the nearest preceding section heading and a link to the source notebook.
 """
@@ -14,7 +15,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = "99-Videos.ipynb"
 
-VIDEO = re.compile(r"\{\{<\s*video\s+(\S+?)(?:\s[^>]*)?>\}\}")
+VIDEO = re.compile(r"\{\{<\s*(video|cfvideo)\s+(\S+?)(?:\s[^>]*)?>\}\}")
 HEADING = re.compile(r"^\s{0,3}(#{1,6})\s+(.*?)\s*#*\s*$")
 DIV_OPENING = re.compile(r"^:{3,}\s*[^\s:]")
 EXPLICIT_ID = re.compile(r"\s*\{[^}]*?#([\w:.-]+)[^}]*\}\s*$")
@@ -36,7 +37,7 @@ def chapter_notebooks():
 
 
 def find_videos(path):
-    """Return (heading, anchor, video path) triples in document order."""
+    """Return (heading, anchor, shortcode, video) tuples in document order."""
     nb = json.loads((ROOT / path).read_text(encoding="utf-8"))
     found = []
     heading = anchor = None
@@ -62,8 +63,8 @@ def find_videos(path):
                     seen[anchor] = count + 1
                     if count:
                         anchor = f"{anchor}-{count}"
-            for video in VIDEO.findall(line):
-                found.append((heading, anchor, video))
+            for shortcode, video in VIDEO.findall(line):
+                found.append((heading, anchor, shortcode, video))
             if line.strip():
                 previous = line.strip()
     return found
@@ -81,12 +82,12 @@ def build_notebook(videos_by_notebook):
         if not videos:
             continue
         cells.append(markdown_cell(f"## {Path(path).stem}"))
-        for heading, anchor, video in videos:
+        for heading, anchor, shortcode, video in videos:
             title = f"### {heading}\n\n" if heading else ""
             target = f"{path}#{anchor}" if anchor else path
             label = f"{Path(path).stem}, section \"{heading}\"" if heading else Path(path).stem
             link = f"\n\n[Go to this video in the chapter: {label}]({target})"
-            cells.append(markdown_cell(f"{title}{{{{< video {video} >}}}}{link}"))
+            cells.append(markdown_cell(f"{title}{{{{< {shortcode} {video} >}}}}{link}"))
     return {
         "cells": cells,
         "metadata": {

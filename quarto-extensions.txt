@@ -1,0 +1,4 @@
+# Quarto extensions used by this project (one per line, owner/repo@tag).
+# Install all of them from the project root with:
+#   grep -v '^#' quarto-extensions.txt | grep . | xargs -n1 quarto add --no-prompt
+boyko/quarto-cfvideo@v1.1.0

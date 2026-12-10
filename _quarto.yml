@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _site
+  resources:
+    - posters
 
 book:
   title: "Introduction to Statistic"
@@ -28,6 +30,12 @@ book:
     - A-01-Two-Faces-of-e.ipynb
 
 bibliography: references.bib
+
+filters:
+  - cfvideo
+
+videos-url: "https://manim-videos.manim-videos.workers.dev/videos/{id}.mp4"
+videos-poster-default: posters/default.svg
 
 format:
   html:
