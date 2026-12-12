@@ -82,3 +82,4 @@ __pycache__/
 **/*.quarto_ipynb
 site_libs
 claude_sandbox.sh
+/lit/
