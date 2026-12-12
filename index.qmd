@@ -44,12 +44,6 @@ Course notebooks will be linked here as they are added. Each notebook can be ope
 
 TBA
 
-## GitHub Repository
-
-All course materials will be available in the GitHub repository:
-
-[{{< var github >}}]({{< var github >}})
-
 ## Google Account
 
 Some of the examples will be implemented in Python through Jupyter notebooks. We recommend using Google Colab to run them. You will need a Google account to use Google Colab. If you don't have one, please register: <https://accounts.google.com/signup>.
