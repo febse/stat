@@ -25,6 +25,10 @@ book:
     # - 04-E-Kidney-Cancer-Counties.ipynb
     - 06-Continuous-Distributions.ipynb
     - 07-Estimation.ipynb
+    - part: "Bivariate Distributions"
+      chapters:
+        - 05-Bi-variate-Discrete-Distributions.ipynb
+        - 05-B-Covariance-and-Correlation.ipynb
     - 99-Videos.ipynb
     - references.qmd
 
