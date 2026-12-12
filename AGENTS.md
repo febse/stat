@@ -22,6 +22,9 @@ management and GitHub Actions for CI build checks and GitHub Pages publishing.
 
 - `index.qmd` — book landing page.
 - `_quarto.yml` — Quarto book configuration.
+- `class/` — classroom versions of the notebooks, maintained by hand (not generated).
+- `python/` — simulations, one module per chapter; chapters call them from hidden cells and
+  show only figures and tables.
 - `_variables.yml` — reusable Quarto variables (site URL, repo links).
 - `references.qmd` / `references.bib` — bibliography.
 - `.github/workflows/pr-build.yml` — renders the book on every PR to `main` as a build check.

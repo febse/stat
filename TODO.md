@@ -21,7 +21,7 @@
 - The link labelled "Insurance Game" points to the Desmos demand-function calculator, while `04-F` links the actual game at `uni-sofia.vercel.app/games/insurance`.
 - The first four notebook links point to `class/` versions and the rest to the full versions. Make this consistent.
 - `04-B-2-Practice-Problems-Discrete-Distributions` and `99-Videos` are missing from the notebook list.
-- The `class/` folder (31 tracked files) contains stale notebooks from old chapter names (for example `04-A-Law-Of-Large-Numbers`, `05-Moments-Discrete-Distributions`, `09-Important-Discrete-Distributions`). Regenerate it with `scripts/make_class_notebooks.py` and remove obsolete files.
+- The `class/` folder is now maintained by hand. It holds notebooks under old chapter names (for example `04-A-Law-Of-Large-Numbers`, `05-Moments-Discrete-Distributions`) and has no class version of `04-A-2` or `04-B-2`.
 - "Grading: TBA" and "Course notebooks will be linked here as they are added" read as unfinished. The schedule is hardcoded.
 
 ## Not reviewed
