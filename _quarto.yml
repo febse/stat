@@ -27,8 +27,10 @@ book:
     - 07-Estimation.ipynb
     - part: "Bivariate Distributions"
       chapters:
-        - 05-Bi-variate-Discrete-Distributions.ipynb
+        - 05-Bivariate-Discrete-Distributions.ipynb
         - 05-B-Covariance-and-Correlation.ipynb
+        - 05-C-Independence.ipynb
+        - 05-D-Prediction.ipynb
     - 99-Videos.ipynb
     - references.qmd
 
