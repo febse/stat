@@ -7,6 +7,8 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 
+from plot_theme import BAR, C_BLUE, C_ORANGE
+
 
 def coin_game(n_games=1000, seed=42):
     """Two tosses per game (1 is heads) and a payoff of 1 EUR for at least one head."""
@@ -24,7 +26,7 @@ def payoff_shares(games):
 
 def plot_payoff_shares(games):
     """Empirical probability mass function of the payoff."""
-    grid = sns.displot(x="payoff", data=games, stat="probability")
+    grid = sns.displot(x="payoff", data=games, stat="probability", **BAR)
     plt.xlabel("Payoff")
     plt.ylabel("Proportions")
     return grid.figure
@@ -34,19 +36,19 @@ def plot_two_games(outcomes_1, probabilities_1, outcomes_2, probabilities_2, n_g
     """Play each of two games n_games times and plot the empirical frequencies and means."""
     rng = np.random.default_rng(seed=seed)
     games = [
-        ("Game 1", outcomes_1, probabilities_1, "skyblue", "tab:blue"),
-        ("Game 2", outcomes_2, probabilities_2, "orange", "tab:orange"),
+        ("Game 1", outcomes_1, probabilities_1, C_BLUE, "--"),
+        ("Game 2", outcomes_2, probabilities_2, C_ORANGE, ":"),
     ]
     width = 0.15
 
     fig, ax = plt.subplots(figsize=(7, 4))
     # The bars of the two games are shifted so that they stand next to each other
-    for (name, outcomes, probabilities, color, line_color), shift in zip(games, (-width / 2, width / 2)):
+    for (name, outcomes, probabilities, color, line_style), shift in zip(games, (-width / 2, width / 2)):
         results = rng.choice(outcomes, size=n_games, p=probabilities)
         frequencies = [np.mean(results == outcome) for outcome in outcomes]
-        ax.bar(np.asarray(outcomes) + shift, frequencies, width=width, color=color, label=name)
+        ax.bar(np.asarray(outcomes) + shift, frequencies, width=width, color=color, label=name, **BAR)
         ax.axvline(
-            results.mean(), color=line_color, linestyle="--", linewidth=2,
+            results.mean(), color=color, linestyle=line_style, linewidth=2,
             label=f"Simulated mean, {name.lower()} = {results.mean():.2f}",
         )
 
@@ -54,7 +56,6 @@ def plot_two_games(outcomes_1, probabilities_1, outcomes_2, probabilities_2, n_g
     ax.set_ylabel("Relative frequency")
     ax.set_title(f"Comparison of Two Games: {n_games} Simulated Plays of Each")
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=2)
-    ax.grid(axis="y", alpha=0.3)
     fig.tight_layout()
     return fig
 

@@ -6,6 +6,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+from plot_theme import C_BLUE, C_ORANGE
+
 
 def policies(z):
     """Number of policies sold in a month at the premium z."""
@@ -46,12 +48,11 @@ def simulate_default(premiums=(260, 2500 / 9, 300, 312.5, 350), number_of_months
 def plot_default(results):
     """Simulated probability of default and the bound against the premium."""
     fig = plt.figure(figsize=(8, 5))
-    plt.plot(results["premium"], results["bound on P(default)"], "o--", label="Chebyshev bound")
-    plt.plot(results["premium"], results["simulated P(default)"], "s--", label="Simulation")
+    plt.plot(results["premium"], results["bound on P(default)"], "s--", color=C_ORANGE, label="Chebyshev bound")
+    plt.plot(results["premium"], results["simulated P(default)"], "o-", color=C_BLUE, label="Simulation")
     plt.xlabel("Premium $z$ (EUR)")
     plt.ylabel("Probability of default")
     plt.legend()
-    plt.grid(True)
     return fig
 
 

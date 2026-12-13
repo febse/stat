@@ -61,12 +61,33 @@ These rules define a lightweight standard for working in courses created from th
 - Use readable variable names (no one-letter names except standard math indices).
 - Add brief comments only when they improve learning clarity.
 
+### Plot style
+
+- Every chapter with figures loads `python/plot_theme.py` in a hidden cell before the first figure.
+- Use its names (`C_BLUE`, `C_ORANGE`, `MEAN`, `REF`, `BAR`, `SCATTER`, `MARKERS`, `SEQ`, ...); no literal colours in chapters or modules.
+- Vermillion is for emphasis only (mean, model curve, highlighted area), not for a data series.
+
 ### 5) Mathematical content quality
 
 - State assumptions explicitly before formulas/theorems.
 - Distinguish theorem statement vs. proof vs. approximation notes.
 - For approximations, include validity conditions.
 - Prefer standard symbols/functions.
+
+### Two tiers of detail
+
+- Main text (intuitive): definitions and theorem statements, conditions in plain words, a figure
+  or number, a short "why".
+- `::: {.rigor title="..."}` boxes (more rigorous, calculus level): precise definitions,
+  derivations, proofs, edge cases, error bounds. The purple Σ icon marks the tier, so the
+  title names only the topic.
+- The main text must make sense, and every exercise must be solvable, with all boxes closed.
+- Put a box right after the statement it backs up; theorem statements stay outside it.
+- Solution, hint and video boxes stay as they are.
+- Algebra that students should be able to follow (e.g. rearranging inequalities into a
+  confidence interval) stays in the main text.
+- Theorems used without proof (e.g. Slutsky) are said to be out of scope.
+- So far applied to `04-B-1`, `04-D`, `07-Estimation` and `07-B-Confidence-Intervals`.
 
 ### 6) Quarto and rendering
 

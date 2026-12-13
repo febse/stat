@@ -7,6 +7,8 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
+from plot_theme import MEAN, SCATTER
+
 
 def plot_running_means(number_of_rolls=2000, number_of_series=5, seed=42):
     """Running average of die rolls for several independent series."""
@@ -18,7 +20,7 @@ def plot_running_means(number_of_rolls=2000, number_of_series=5, seed=42):
     fig = plt.figure()
     for series in running_mean:
         plt.plot(number_of_observations, series, linewidth=1)
-    plt.axhline(3.5, color="black", linestyle="--", label="Expected value 3.5")
+    plt.axhline(3.5, **MEAN, label="Expected value 3.5")
     plt.xlabel("Number of rolls n")
     plt.ylabel("Average of the first n rolls")
     plt.legend()
@@ -65,8 +67,8 @@ def simulate_counties(number_of_counties=500, cancer_risk=0.001, seed=2024):
 def plot_county_rates(counties, cancer_risk=0.001):
     """Observed rate against the population of the county."""
     fig = plt.figure()
-    plt.scatter(counties["population"], counties["rate in %"], s=12, alpha=0.6)
-    plt.axhline(100 * cancer_risk, color="black", linestyle="--", label=f"True risk {cancer_risk:.1%}")
+    plt.scatter(counties["population"], counties["rate in %"], s=12, **SCATTER)
+    plt.axhline(100 * cancer_risk, **MEAN, label=f"True risk {cancer_risk:.1%}")
     plt.xlabel("County population n")
     plt.ylabel("Observed cancer rate (%)")
     plt.legend()

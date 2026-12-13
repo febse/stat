@@ -7,3 +7,20 @@
 .callout.video .callout-title-container {
   font-weight: 500;
 }
+
+/* Scale wide code-cell figures down to the text column instead of cutting them off */
+img.figure-img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* "More rigorous" boxes: own icon and accent colour, to tell them from solutions */
+.callout.rigor.callout {
+  border-left-color: #6f42c1 !important;
+}
+.callout.rigor .callout-header {
+  background-color: rgba(111, 66, 193, 0.1) !important;
+}
+.callout.rigor .callout-icon::before {
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236f42c1" viewBox="0 0 16 16"><path d="M3 1h10v3.2h-1.6V2.8H6.2L10.4 8l-4.2 5.2h5.2v-1.4H13V15H3v-1.2L7.7 8 3 2.2z"/></svg>') !important;
+}
