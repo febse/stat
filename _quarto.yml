@@ -9,6 +9,9 @@ book:
   author: "Boyko Amarov"
   date: last-modified
 
+  sidebar:
+    collapse-level: 1
+
   chapters:
     - index.qmd
     - part: "Probability"
