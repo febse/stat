@@ -20,6 +20,7 @@ book:
         - 01-05-Conditional-Probability.ipynb
         - 01-06-Bayes-Theorem.ipynb
         - 01-07-Conditional-Probability-Fallacies.ipynb
+        - 01-08-Practice-Problems-Probability.ipynb
     - part: "Discrete Random Variables"
       chapters:
         - 02-01-Discrete-Distributions.ipynb

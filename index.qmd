@@ -38,6 +38,7 @@ Each notebook can be opened directly in Google Colab. For some chapters the link
 - [01-05-Conditional-Probability](https://colab.research.google.com/github/febse/stat/blob/main/class/01-05-Conditional-Probability.ipynb)
 - [01-06-Bayes-Theorem](https://colab.research.google.com/github/febse/stat/blob/main/01-06-Bayes-Theorem.ipynb)
 - [01-07-Conditional-Probability-Fallacies](https://colab.research.google.com/github/febse/stat/blob/main/class/01-07-Conditional-Probability-Fallacies.ipynb)
+- [01-08-Practice-Problems-Probability](https://colab.research.google.com/github/febse/stat/blob/main/01-08-Practice-Problems-Probability.ipynb)
 - [02-01-Discrete-Distributions](https://colab.research.google.com/github/febse/stat/blob/main/02-01-Discrete-Distributions.ipynb)
 - [02-02-Expected-Value-and-CDF](https://colab.research.google.com/github/febse/stat/blob/main/02-02-Expected-Value-and-CDF.ipynb)
 - [02-03-Expected-Value-and-Variance](https://colab.research.google.com/github/febse/stat/blob/main/02-03-Expected-Value-and-Variance.ipynb)

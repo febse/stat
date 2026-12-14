@@ -40,11 +40,12 @@ the standard notation used throughout the exercise classes, to understand some o
 16. What happens to mean, variance and standard deviation under $cX$ and $X + c$?
 17. $E(X+Y)$ and $\text{Var}(X+Y)$: which rule needs independence?
 18. How are the Bernoulli and binomial distributions related, including mean and variance?
-19. Which assumptions make a count binomial? What goes wrong when drawing without replacement?
-20. How do the binomial and geometric distributions differ?
-21. A die showed no six five times. Is a six due? Which assumption settles it?
-22. How is the Poisson distribution related to the binomial? When is it a reasonable probability model?
-23. How do you get the distribution of a sum of two dice, and where is independence used?
+19. How are the Poisson mean and variance related to the binomial mean and variance?
+20. Which assumptions make a count binomial? What goes wrong when drawing without replacement?
+21. How do the binomial and geometric distributions differ?
+22. A die showed no six five times. Is a six due? Which assumption settles it?
+23. How is the Poisson distribution related to the binomial? When is it a reasonable probability model?
+24. How do you get the distribution of a sum of two dice, and where is independence used?
 
 ### Skills {.unnumbered}
 
@@ -60,12 +61,12 @@ the standard notation used throughout the exercise classes, to understand some o
 
 ### Questions {.unnumbered}
 
-24. What does the law of large numbers say, and how does it support the frequency meaning of probability?
-25. After ten tails in a row, will heads "catch up"? Explain.
-26. Why is the sample average random? Which of the formulas for its mean and variance needs independence?
-27. What does the law of large numbers depend on? Give a case where it fails and explain why it fails.
-28. Why do the smallest groups often show both the highest and the lowest rates?
-29. Given the Chebyshev inequality, explain what it claims.
+25. What does the law of large numbers say, and how does it support the frequency meaning of probability?
+26. After ten tails in a row, will heads "catch up"? Explain.
+27. Why is the sample average random? Which of the formulas for its mean and variance needs independence?
+28. What does the law of large numbers depend on? Give a case where it fails and explain why it fails.
+29. Why do the smallest groups often show both the highest and the lowest rates?
+30. Given the Chebyshev inequality, explain what it claims.
 
 ### Skills {.unnumbered}
 
@@ -75,14 +76,14 @@ the standard notation used throughout the exercise classes, to understand some o
 
 ### Questions {.unnumbered}
 
-30. How are a density and a probability related? Can a density exceed 1?
-31. How do a density, a CDF and a PMF correspond to each other? Can the CDF become negative?
-32. How does the normal density change depending on $\mu$ and $\sigma$?
-33. What does standardizing achieve? Does it make a variable normal?
-34. How are quantiles and the CDF related? What does the 0.95 quantile mean in repeated observations?
-35. What does the central limit theorem say, and what does it require? Must the data be normal?
-36. How do the law of large numbers and the central limit theorem complement each other?
-37. Why can a binomial probability for large $n$ be approximated with a normal distribution?
+31. How are a density and a probability related? Can a density exceed 1?
+32. How do a density, a CDF and a PMF correspond to each other? Can the CDF become negative?
+33. How does the normal density change depending on $\mu$ and $\sigma$?
+34. What does standardizing achieve? Does it make a variable normal?
+35. How are quantiles and the CDF related? What does the 0.95 quantile mean in repeated observations?
+36. What does the central limit theorem say, and what does it require? Must the data be normal?
+37. How do the law of large numbers and the central limit theorem complement each other?
+38. Why can a binomial probability for large $n$ be approximated with a normal distribution?
 
 ### Skills {.unnumbered}
 
@@ -94,18 +95,18 @@ the standard notation used throughout the exercise classes, to understand some o
 
 ### Questions {.unnumbered}
 
-38. How are parameter, estimator and estimate related? Which of them is random?
-39. How is the likelihood related to the probability mass function? What does maximum likelihood choose?
-40. How are the standard deviation of the data and the standard error related?
-41. What does "95% confidence" mean in repeated sampling? Is $p$ in your interval with probability 0.95?
-42. How do sample size, spread and confidence level affect the width of a confidence interval?
-43. How is testing a hypothesis like a court trial?
-44. What does a 5% significance level mean in repeated sampling?
-45. How are Type I error, Type II error, power and sample size related?
-46. What is a p-value? Which conditional probability is it, and which is it not?
-47. "We did not reject $H_0$." Why does this not show that $H_0$ is true?
-48. How is the sampling distribution of the mean related to the t-test? Where does the central limit theorem enter?
-49. How is a two-sided test related to a confidence interval? When is a one-sided test appropriate?
+39. How are parameter, estimator and estimate related? Which of them is random?
+40. How is the likelihood related to the probability mass function? What does maximum likelihood choose?
+41. How are the standard deviation of the data and the standard error related?
+42. What does "95% confidence" mean in repeated sampling? Is $p$ in your interval with probability 0.95?
+43. How do sample size, spread and confidence level affect the width of a confidence interval?
+44. How is testing a hypothesis like a court trial?
+45. What does a 5% significance level mean in repeated sampling?
+46. How are Type I error, Type II error, power and sample size related?
+47. What is a p-value? Which conditional probability is it, and which is it not?
+48. "We did not reject $H_0$." Why does this not show that $H_0$ is true?
+49. How is the sampling distribution of the mean related to the t-test? Where does the central limit theorem enter?
+50. How is a two-sided test related to a confidence interval? When is a one-sided test appropriate?
 
 ### Skills {.unnumbered}
 
