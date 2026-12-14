@@ -87,7 +87,7 @@ These rules define a lightweight standard for working in courses created from th
 - Algebra that students should be able to follow (e.g. rearranging inequalities into a
   confidence interval) stays in the main text.
 - Theorems used without proof (e.g. Slutsky) are said to be out of scope.
-- So far applied to `04-B-1`, `04-D`, `07-Estimation` and `07-B-Confidence-Intervals`.
+- So far applied to `04-B-1-Waiting-Times-and-Rare-Events`, `04-D-Law-Of-Large-Numbers`, `05-B-Covariance-and-Correlation`, `06-B-Normal-Distribution`, `07-B-Confidence-Intervals` and `07-Estimation`.
 
 ### 6) Quarto and rendering
 

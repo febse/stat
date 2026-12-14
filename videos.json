@@ -1,0 +1,536 @@
+{
+  "updated_at": "2026-12-14T11:36:56+02:00",
+  "videos": {
+    "labour/elasticity-labour-demand-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/26-elasticity-labour-demand/1080p30/ElasticityLabourDemandBG_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 4494141,
+      "sha256": "2708b8cfb3eebc469c982577930f30995077bcb9016aa29d8581bd45d7ee1b9f",
+      "updated_at": "2026-12-09T11:58:02+02:00",
+      "deployed_at": "2026-12-09T11:58:22+02:00"
+    },
+    "labour/labour-demand-short-run-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/14-labour-demand-short-run/1080p30/LabourDemandShortRunBG_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 3067959,
+      "sha256": "4c78926b271eb6ec884e77df20496169d50b6d9f4b1b07b8cfee9edd2bb42e14",
+      "updated_at": "2026-12-08T12:45:30+02:00",
+      "deployed_at": "2026-12-08T12:45:50+02:00"
+    },
+    "labour/linear-marginal-product-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/20-linear-marginal-product/1080p30/LinearMarginalProductBG_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 2120660,
+      "sha256": "cd8b774c14abd3e087e2f4af4dc08a015a5c2d4926cecfaaeb09959783f71731",
+      "updated_at": "2026-12-08T09:47:45+02:00",
+      "deployed_at": "2026-12-08T09:47:59+02:00"
+    },
+    "labour/marginal-cost-labour-demand-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/24-marginal-cost-labour-demand/1080p30/MarginalCostLabourDemandBG_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 7266544,
+      "sha256": "5f3916c57c944af577f8759be21636b8564600c23164951fa87d35af6d5e4b5a",
+      "updated_at": "2026-12-09T11:01:10+02:00",
+      "deployed_at": "2026-12-09T11:01:48+02:00"
+    },
+    "labour/price-change-labour-demand-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/23-price-change-labour-demand/1080p30/PriceChangeLabourDemandBG_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 2357713,
+      "sha256": "63880c438b43ff59cab24aa8d88782b5e43dd7248428541e71050aafc0290185",
+      "updated_at": "2026-12-08T13:01:11+02:00",
+      "deployed_at": "2026-12-08T13:01:32+02:00"
+    },
+    "labour/production-function-divisible-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/22-production-function-divisible/1080p30/ProductionFunctionDivisibleBG_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 3976869,
+      "sha256": "a9ebd54b194f7de98747df4b789365f80d996c9b2523c6afdb4577de7b50ea15",
+      "updated_at": "2026-12-08T11:34:46+02:00",
+      "deployed_at": "2026-12-08T11:35:11+02:00"
+    },
+    "labour/production-function-linear-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/19-production-function-linear/1080p30/ProductionFunctionLinearBG.mp4",
+      "suffix": ".mp4",
+      "bytes": 1683318,
+      "sha256": "ef77cc1ae6eaba7e18e597618bafaf072374e686e026433365e0c273a0c49298",
+      "updated_at": "2026-12-07T21:45:38+02:00",
+      "deployed_at": "2026-12-07T21:47:22+02:00"
+    },
+    "labour/production-function-sqrt-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/21-production-function-sqrt/1080p30/ProductionFunctionSqrtBG_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 4298261,
+      "sha256": "0bd30bca7c55f66854bb7c2b860779c4b8ffc196e0be350d9e3e209b3de9140b",
+      "updated_at": "2026-12-08T09:45:29+02:00",
+      "deployed_at": "2026-12-08T09:45:48+02:00"
+    },
+    "labour/wage-change-optimal-production-bg": {
+      "topic": "labour",
+      "source": "media/labour/videos/25-wage-change-optimal-production/1080p30/WageChangeOptimalProductionBG_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 2376927,
+      "sha256": "654987edf54db5c17ec58a871b5e588a0e0da96010594483787f9940341d1c2d",
+      "updated_at": "2026-12-09T11:05:40+02:00",
+      "deployed_at": "2026-12-09T11:05:55+02:00"
+    },
+    "stats/binomial-coefficients": {
+      "topic": "stats",
+      "source": "media/stats/videos/binomial_coefficients/1080p30/BinomialCoefficients_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 1654747,
+      "sha256": "1e8dc5c0b218bbe7d65028c5fac716dc9ab14adcd887ba7be0a8d7bdd420261b",
+      "updated_at": "2026-12-09T23:23:53+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/binomial-from-bernoulli": {
+      "topic": "stats",
+      "source": "media/stats/videos/binomial_from_bernoulli/1080p30/BinomialFromBernoulli.mp4",
+      "suffix": ".mp4",
+      "bytes": 1554321,
+      "sha256": "54eed8947c7d091d99ac2e9a2a0c9d847e3cb86b17fc4cb82dfcf7db20271bda",
+      "updated_at": "2026-12-09T23:24:04+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/bivariate-marginals": {
+      "topic": "stats",
+      "source": "media/stats/videos/bivariate_normal/1080p30/BivariateMarginals.mp4",
+      "suffix": ".mp4",
+      "bytes": 4869696,
+      "sha256": "d4611e4b0aacbf6fe8cdc6282b53c94e21af93a50141c97b219d9423c094e358",
+      "updated_at": "2026-12-12T20:33:35+02:00",
+      "deployed_at": "2026-12-12T20:33:59+02:00"
+    },
+    "stats/chain-rule-areas": {
+      "topic": "stats",
+      "source": "media/stats/videos/chain_rule_areas_abc/1080p30/ChainRuleAreas.mp4",
+      "suffix": ".mp4",
+      "bytes": 2936795,
+      "sha256": "b1e501dd51695013d6d0b9026f3d1515cf876ce7ae87ad424ab2d612cdf583f4",
+      "updated_at": "2026-12-09T23:24:37+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/chebyshev-inequality": {
+      "topic": "stats",
+      "source": "media/stats/videos/chebyshev_inequality/1080p30/ChebyshevInequality_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 8412162,
+      "sha256": "96ca9f2fa75e710e585ad9b1534d4fa4d270a7af605112c3fbff4b7af37e2e94",
+      "updated_at": "2026-12-09T23:25:44+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/conditional-probability-definition": {
+      "topic": "stats",
+      "source": "media/stats/videos/conditional_probability_definition/1080p30/ConditionalProbabilityDefinition.mp4",
+      "suffix": ".mp4",
+      "bytes": 7976993,
+      "sha256": "e24d0e168f32fd1be67cb9e3573be8267ee3d627e3e902e3d12fa221793c9ad7",
+      "updated_at": "2026-12-09T23:26:39+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/convolution-dice": {
+      "topic": "stats",
+      "source": "media/stats/videos/convolution_dice/1080p30/ConvolutionDice_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 4981373,
+      "sha256": "fc9698c64cdc5201dc3900150d4ed29c62d7015ebe29d76831215ab0738a2b8d",
+      "updated_at": "2026-12-09T23:27:32+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/dancing-pairs-e": {
+      "topic": "stats",
+      "source": "media/stats/videos/dancing_pairs_e/1080p30/DancingPairsE_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 1884236,
+      "sha256": "160f2394ce833ba04a24b322c7f6296dafebcb73a8e589639692c3faa2559e66",
+      "updated_at": "2026-12-09T23:27:47+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/derivatives": {
+      "topic": "stats",
+      "source": "media/stats/videos/derivatives/1080p30/Derivatives_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 2219984,
+      "sha256": "c272ab3e61ce8dab35d7abcc1795d74cca42ab877745ab2ccc52695de1cc881c",
+      "updated_at": "2026-12-09T23:28:06+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/distance-and-slope": {
+      "topic": "stats",
+      "source": "media/stats/videos/derivatives/1080p30/DistanceAndSlope_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 4354032,
+      "sha256": "76d76d42e0afde7c440a67f0893db825958c9a2c1ca32601d7bd13951da58714",
+      "updated_at": "2026-12-09T23:28:36+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/double-integral": {
+      "topic": "stats",
+      "source": "media/stats/videos/double_integral/1080p30/DoubleIntegral.mp4",
+      "suffix": ".mp4",
+      "bytes": 2099663,
+      "sha256": "1d2e17d9f9a27dbd5abda5a8489adbe31cf6c61ce84f89be388539865adf2331",
+      "updated_at": "2026-12-09T23:28:43+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/empirical-correlation": {
+      "topic": "stats",
+      "source": "media/stats/videos/correlation/1080p30/EmpiricalCorrelation_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 7764041,
+      "sha256": "145470d00eb6f8785f06b13277f36319243cd5a7bfa63804804a707a57d0a4cf",
+      "updated_at": "2026-12-13T17:30:29+02:00",
+      "deployed_at": "2026-12-13T17:30:53+02:00"
+    },
+    "stats/expected-value": {
+      "topic": "stats",
+      "source": "media/stats/videos/expected_value/1080p30/ExpectedValue.mp4",
+      "suffix": ".mp4",
+      "bytes": 1240119,
+      "sha256": "2aae8356dfdf06da2793426d8028fa086577b93207b0e9ba73c6b4b84e422789",
+      "updated_at": "2026-12-09T23:31:37+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/expected-value-center-of-mass": {
+      "topic": "stats",
+      "source": "media/stats/videos/expected_value_center_of_mass/1080p30/ExpectedValueCenterOfMass_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 4259687,
+      "sha256": "2d8fe1c96a6003a16b4155bd74e0249cb67f74f2e227fa10fee13d937a526c33",
+      "updated_at": "2026-12-09T23:32:04+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/expected-value-riemann-sum": {
+      "topic": "stats",
+      "source": "media/stats/videos/riemann_normal/1080p30/ExpectedValue.mp4",
+      "suffix": ".mp4",
+      "bytes": 2014671,
+      "sha256": "b185cfa9531b1e036ed983ac40c41370256b5e6ad11658c8f954e431027043dc",
+      "updated_at": "2026-12-09T23:31:28+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/inclusion-exclusion": {
+      "topic": "stats",
+      "source": "media/stats/videos/inclusion_exclusion/1080p30/InclusionExclusion_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 2951270,
+      "sha256": "30c3f61d168e45f3396b39c6105f1dfb10ad049b5ab7e69b805939dc48491e42",
+      "updated_at": "2026-12-09T23:28:57+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/independence-definition": {
+      "topic": "stats",
+      "source": "media/stats/videos/conditional_probability_definition/1080p30/IndependenceDefinition.mp4",
+      "suffix": ".mp4",
+      "bytes": 3646231,
+      "sha256": "388ded66ce86768c90629d907f381df17cce0b89a2b548f606e4694723a825ff",
+      "updated_at": "2026-12-09T23:27:07+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/law-of-large-numbers": {
+      "topic": "stats",
+      "source": "media/stats/videos/lln_chebyshev/1080p30/LawOfLargeNumbers_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 14255892,
+      "sha256": "95cd13a4e03680eb621289a4850ad61a152773b0514ad9708feca368e01f04c8",
+      "updated_at": "2026-12-09T23:29:37+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/linear-transformation": {
+      "topic": "stats",
+      "source": "media/stats/videos/linear_transformation/1080p30/LinearTransformation_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 3024620,
+      "sha256": "852b20d0a6fe4c9465f27eec64f4fe0e734c749a71b15961411710652f161d8d",
+      "updated_at": "2026-12-12T15:50:29+02:00",
+      "deployed_at": "2026-12-12T15:50:56+02:00"
+    },
+    "stats/lottery": {
+      "topic": "stats",
+      "source": "media/stats/videos/lottery/1080p30/Lottery.mp4",
+      "suffix": ".mp4",
+      "bytes": 2025708,
+      "sha256": "d61c74636cb2ada0b0b16b48b3d1159141031332d753548f77d2173ea9b739ec",
+      "updated_at": "2026-12-09T23:29:50+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/mle-binomial": {
+      "topic": "stats",
+      "source": "media/stats/videos/mle_binomial/1080p30/MLEBinomial_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 1955728,
+      "sha256": "d6e00d901402792edcb9d17d2021e92d9dc5d064a13aad6c40cc775fd921a0c6",
+      "updated_at": "2026-12-09T23:30:05+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/mle-intro": {
+      "topic": "stats",
+      "source": "media/stats/videos/mle_binomial/1080p30/MLEIntro_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 4045426,
+      "sha256": "2e9ec3565b5a533d337133a3babe5c844ea64a3fa12b00ef0e1b37c5616c50b1",
+      "updated_at": "2026-12-09T23:30:35+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/partial-derivatives": {
+      "topic": "stats",
+      "source": "media/stats/videos/partial_derivatives/1080p30/PartialDerivatives_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 7369454,
+      "sha256": "174e2174a285d17f5c9eb58422cce5ddc14d57282af1b9d4603359ed84eebb84",
+      "updated_at": "2026-12-09T23:31:05+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/pmf-cdf": {
+      "topic": "stats",
+      "source": "media/stats/videos/pmf_cdf/1080p30/PMFandCDF_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 4668189,
+      "sha256": "b71b017024b536d46f81c6206b15a4ebe67c112c931843410e064ce390393116",
+      "updated_at": "2026-12-12T11:26:50+02:00",
+      "deployed_at": "2026-12-12T11:27:34+02:00"
+    },
+    "stats/poisson-limit": {
+      "topic": "stats",
+      "source": "media/stats/videos/poisson_limit/1080p30/PoissonLimit_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 5288467,
+      "sha256": "fff22c5cc9d94e4bc64d3723852212e9f169908a1794d5d10f8c5c8603dce713",
+      "updated_at": "2026-12-13T20:38:34+02:00",
+      "deployed_at": "2026-12-13T20:38:59+02:00"
+    },
+    "stats/portfolio-two-stocks": {
+      "topic": "stats",
+      "source": "media/stats/videos/portfolio_two_stocks/1080p30/PortfolioTwoStocks.mp4",
+      "suffix": ".mp4",
+      "bytes": 2417920,
+      "sha256": "7e21386e0b6b15d26a40336ca29ab4ada32423b29a406808c7c9eabe95281e9e",
+      "updated_at": "2026-12-10T08:22:28+02:00",
+      "deployed_at": "2026-12-10T08:22:50+02:00"
+    },
+    "stats/qq-plot": {
+      "topic": "stats",
+      "source": "media/stats/videos/qq_plot/1080p30/QQPlot_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 10462217,
+      "sha256": "b3a3436d09822f390585d6badceb5d4a925f0d594b5acffdb6386d4ef961ce7d",
+      "updated_at": "2026-12-13T23:38:08+02:00",
+      "deployed_at": "2026-12-13T23:38:34+02:00"
+    },
+    "stats/random-variable": {
+      "topic": "stats",
+      "source": "media/stats/videos/random_variable/1080p30/RandomVariable_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 3539343,
+      "sha256": "cf35410295091bb29c69f58664a8a4e7abb71170a1b3add8ddf8bc8cbcbd29b1",
+      "updated_at": "2026-12-12T12:11:05+02:00",
+      "deployed_at": "2026-12-12T12:22:57+02:00"
+    },
+    "stats/riemann-normal": {
+      "topic": "stats",
+      "source": "media/stats/videos/riemann_normal/1080p30/RiemannNormal.mp4",
+      "suffix": ".mp4",
+      "bytes": 2390737,
+      "sha256": "0490355b1fdef2d97acf9245a3eb4bba19ad3692be3c170fb69c65955805704f",
+      "updated_at": "2026-12-09T23:31:18+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/standardization": {
+      "topic": "stats",
+      "source": "media/stats/videos/standardization/1080p30/Standardization_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 4017848,
+      "sha256": "b3f19d85e952256851a7a8fc07f6898f310a9454fa5c02d0449e6749fc741c3b",
+      "updated_at": "2026-12-12T15:46:52+02:00",
+      "deployed_at": "2026-12-12T15:50:56+02:00"
+    },
+    "stats/total-expectation-indicator": {
+      "topic": "stats",
+      "source": "media/stats/videos/total_expectation_indicator/1080p30/TotalExpectationIndicator_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 3751012,
+      "sha256": "65d0410c66dba02057046e1b59dcb460af6a57a98d76d29fa84bd33ca97d8220",
+      "updated_at": "2026-12-14T11:36:36+02:00",
+      "deployed_at": "2026-12-14T11:36:56+02:00"
+    },
+    "stats/total-probability": {
+      "topic": "stats",
+      "source": "media/stats/videos/total_probability/1080p30/TotalProbability_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 3138952,
+      "sha256": "21c05e8c1de7a69e6f2af773feb4267c46e696f2bccb80ce058e785e33db13aa",
+      "updated_at": "2026-12-14T11:11:42+02:00",
+      "deployed_at": "2026-12-14T11:12:03+02:00"
+    },
+    "stats/two-pairs": {
+      "topic": "stats",
+      "source": "media/stats/videos/two_pairs/1080p30/TwoPairs.mp4",
+      "suffix": ".mp4",
+      "bytes": 2919873,
+      "sha256": "75a3a0acf057fce6929c6b9ca46d5b1ef0d5b33b631a3b98f25ab62d3b015fa3",
+      "updated_at": "2026-12-09T23:33:04+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/variance-distances": {
+      "topic": "stats",
+      "source": "media/stats/videos/variance_distances/1080p30/VarianceDistances_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 8246945,
+      "sha256": "7637e6ab2dde9c38297af5ff54fa0377e0731669b5ce2806f3f2dfadbc2f1258",
+      "updated_at": "2026-12-09T23:32:47+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "ts/dot-product": {
+      "topic": "ts",
+      "source": "media/ts/videos/dot_product/1080p30/DotProduct.mp4",
+      "suffix": ".mp4",
+      "bytes": 3828905,
+      "sha256": "8fbeb19c149ac23674c4e70a819a7dcff0fe19d5e538457d8a0e7269b548e6e8",
+      "updated_at": "2026-12-13T12:28:07+02:00",
+      "deployed_at": "2026-12-13T12:28:49+02:00"
+    },
+    "ts/ergodic-ar1": {
+      "topic": "ts",
+      "source": "media/ts/videos/ergodicity/1080p30/ErgodicAR1.mp4",
+      "suffix": ".mp4",
+      "bytes": 639933,
+      "sha256": "3cb009ad02a235de5c4e334dd08cce8212b03161cf1392cd53866f816fabd1b6",
+      "updated_at": "2026-12-09T23:23:08+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "ts/ergodic-multiplicative": {
+      "topic": "ts",
+      "source": "media/ts/videos/ergodicity/1080p30/ErgodicMultiplicative.mp4",
+      "suffix": ".mp4",
+      "bytes": 536331,
+      "sha256": "5455412f619cc15dc1d9e39f66f8bc12c623b4efba144c8485b3c00397ac2687",
+      "updated_at": "2026-12-09T23:23:18+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "ts/ergodic-noise": {
+      "topic": "ts",
+      "source": "media/ts/videos/ergodicity/1080p30/ErgodicNoise.mp4",
+      "suffix": ".mp4",
+      "bytes": 550089,
+      "sha256": "7cb6b4e9f58be24d2cd852350a36c48f1438d4fce229717ddc0c6391d3749ace",
+      "updated_at": "2026-12-09T23:23:11+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "ts/ergodic-random-level": {
+      "topic": "ts",
+      "source": "media/ts/videos/ergodicity/1080p30/ErgodicRandomLevel.mp4",
+      "suffix": ".mp4",
+      "bytes": 628698,
+      "sha256": "2c09e9597bd610b82fddbf6d2fe0f96622e881825109f46871294416e3083fe0",
+      "updated_at": "2026-12-09T23:23:14+02:00",
+      "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "ts/frequency-zero": {
+      "topic": "ts",
+      "source": "media/ts/videos/frequency_zero/1080p30/FrequencyZero.mp4",
+      "suffix": ".mp4",
+      "bytes": 2419081,
+      "sha256": "229668de7f813d1702cf7859590530c3780b2d21d0024e9f3e595f2412acc4c2",
+      "updated_at": "2026-12-13T12:39:20+02:00",
+      "deployed_at": "2026-12-13T12:39:39+02:00"
+    },
+    "ts/integration": {
+      "topic": "ts",
+      "source": "media/ts/videos/integration/1080p30/Integration.mp4",
+      "suffix": ".mp4",
+      "bytes": 3823196,
+      "sha256": "b9d614ff0281648d55bb20d4fbf42bbbf838cf96ef8ac7576bf4baa37ab31fe2",
+      "updated_at": "2026-12-12T16:27:32+02:00",
+      "deployed_at": "2026-12-12T16:28:06+02:00"
+    },
+    "ts/kpss-numerator": {
+      "topic": "ts",
+      "source": "media/ts/videos/kpss_numerator/1080p30/KPSSNumerator.mp4",
+      "suffix": ".mp4",
+      "bytes": 1494887,
+      "sha256": "0abf92e1b3458f90f476a3e5679bb670d38cdcdc7fad8a7e41d51d790ca8c4f3",
+      "updated_at": "2026-12-09T19:19:34+02:00",
+      "deployed_at": "2026-12-09T19:19:58+02:00"
+    },
+    "ts/kpss-volatility": {
+      "topic": "ts",
+      "source": "media/ts/videos/kpss_volatility/1080p30/KPSSVolatility.mp4",
+      "suffix": ".mp4",
+      "bytes": 729854,
+      "sha256": "028628e32f8483f9764440191a78215d527ddf134569705d7e2fb1597a2b26e1",
+      "updated_at": "2026-12-09T20:15:15+02:00",
+      "deployed_at": "2026-12-09T20:15:35+02:00"
+    },
+    "ts/lags-differences": {
+      "topic": "ts",
+      "source": "media/ts/videos/lags_differences/1080p30/LagsAndDifferences.mp4",
+      "suffix": ".mp4",
+      "bytes": 4726929,
+      "sha256": "8761756c5f3eb0e2763aecdcba1ff494a68390240da6af9a47d879caa4ce8bf9",
+      "updated_at": "2026-12-12T16:25:01+02:00",
+      "deployed_at": "2026-12-12T16:28:06+02:00"
+    },
+    "ts/long-run-variance": {
+      "topic": "ts",
+      "source": "media/ts/videos/long_run_variance/1080p30/LongRunVariance.mp4",
+      "suffix": ".mp4",
+      "bytes": 5892313,
+      "sha256": "400d635e0ca0d0a67fd6a01dac17e16f72e854f1f50dacd904b6590d14d35b77",
+      "updated_at": "2026-12-09T21:10:32+02:00",
+      "deployed_at": "2026-12-09T21:10:54+02:00"
+    },
+    "ts/phase-remedy": {
+      "topic": "ts",
+      "source": "media/ts/videos/phase_remedy/1080p30/PhaseRemedy.mp4",
+      "suffix": ".mp4",
+      "bytes": 5776794,
+      "sha256": "6b33e738fc987a32a99957a13b61f9b50b9a118f8eacb36be2e43d8f0eecef08",
+      "updated_at": "2026-12-13T16:18:41+02:00",
+      "deployed_at": "2026-12-13T16:19:03+02:00"
+    },
+    "ts/phase-shift": {
+      "topic": "ts",
+      "source": "media/ts/videos/phase_shift/1080p30/PhaseShift.mp4",
+      "suffix": ".mp4",
+      "bytes": 2255918,
+      "sha256": "ff58f14978628ec8290fbeb83e2146d29d3739f70eb49c7ff9392f2720c9e46b",
+      "updated_at": "2026-12-13T16:17:59+02:00",
+      "deployed_at": "2026-12-13T16:19:03+02:00"
+    },
+    "ts/sine-cosine": {
+      "topic": "ts",
+      "source": "media/ts/videos/sine_cosine/1080p30/SineCosine.mp4",
+      "suffix": ".mp4",
+      "bytes": 6566506,
+      "sha256": "01a67584653fcdb6bf1d970f5fb6e68973bf02deedae338361a82faa1c9072fe",
+      "updated_at": "2026-12-13T10:49:22+02:00",
+      "deployed_at": "2026-12-13T10:49:41+02:00"
+    },
+    "ts/sine-similarity": {
+      "topic": "ts",
+      "source": "media/ts/videos/sine_similarity/1080p30/SineSimilarity.mp4",
+      "suffix": ".mp4",
+      "bytes": 3770776,
+      "sha256": "95a47fcb28c315db084c1bef909b435e106f92fd543b7252d547ad3bade167b2",
+      "updated_at": "2026-12-13T12:28:28+02:00",
+      "deployed_at": "2026-12-13T12:28:49+02:00"
+    },
+    "ts/sine-sum": {
+      "topic": "ts",
+      "source": "media/ts/videos/sine_sum/1080p30/SineSum.mp4",
+      "suffix": ".mp4",
+      "bytes": 5792872,
+      "sha256": "e48180f3341450d8bf5481f6ade8a735fe1e166113582b505f13ed74a50d42ee",
+      "updated_at": "2026-12-13T12:43:51+02:00",
+      "deployed_at": "2026-12-13T12:44:08+02:00"
+    }
+  }
+}

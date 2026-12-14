@@ -29,7 +29,7 @@ book:
         - 04-B-1-Waiting-Times-and-Rare-Events.ipynb
         - 04-B-2-Practice-Problems-Discrete-Distributions.ipynb
         - 04-C-Convolution.ipynb
-    - part: "Limit Theorems and Applications"
+    - part: "The Law of Large Numbers"
       chapters:
         - 04-D-Law-Of-Large-Numbers.ipynb
         - 04-F-Insurance-Pricing.ipynb
@@ -48,8 +48,8 @@ book:
     - part: "Bivariate Distributions"
       chapters:
         - 05-Bivariate-Discrete-Distributions.ipynb
-        - 05-B-Covariance-and-Correlation.ipynb
         - 05-C-Independence.ipynb
+        - 05-B-Covariance-and-Correlation.ipynb
         - 05-D-Prediction.ipynb
     - 99-Videos.ipynb
     - references.qmd

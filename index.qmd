@@ -10,22 +10,23 @@
 
 ## Two Levels of Detail
 
-(YYY) **The main text gives the intuition: what a result says, when it applies and why it is plausible. Read it first. It is all you need to follow the chapters and to solve the exercises.**
+The main text gives the intuition: what a result says, when it applies and why it is plausible. Read it first. It is all you need to follow the chapters and to solve the exercises.
 
-(YYY) **Purple boxes with a Σ icon are more rigorous: they contain the technical details, such as precise definitions, derivations and proofs. They are closed by default. Open them if you want to know more.**
+Purple boxes with a Σ icon are more rigorous: they contain the technical details, such as precise definitions, derivations and proofs. They are closed by default. Open them if you want to know more.
 
 ## Interactive Demos
 
 - [Discrete Distributions](https://www.desmos.com/calculator/lycu7bigmc)
 - [Binomial Distribution](https://www.desmos.com/calculator/2pqw3sbemn)
-- [Insurance Game](https://www.desmos.com/calculator/fiyo9fbafj)
+- [Insurance Game](https://uni-sofia.vercel.app/games/insurance)
+- [Demand for Insurance Policies](https://www.desmos.com/calculator/fiyo9fbafj)
 - [The Normal Distribution](https://www.desmos.com/calculator/nzrwf42hlw)
 
 ## Notebooks
 
 [Animation Playground](https://colab.research.google.com/github/febse/stat/blob/main/Manim-Playground.ipynb)
 
-Course notebooks will be linked here as they are added. Each notebook can be opened directly in Google Colab, e.g.:
+Each notebook can be opened directly in Google Colab. For some chapters the link opens the shorter version used in class. All videos are collected in [Videos](99-Videos.ipynb).
 
 - [01-Probability](https://colab.research.google.com/github/febse/stat/blob/main/class/01-Probability.ipynb)
 - [01-B-Sample-Spaces](https://colab.research.google.com/github/febse/stat/blob/main/01-B-Sample-Spaces.ipynb)
@@ -50,6 +51,10 @@ Course notebooks will be linked here as they are added. Each notebook can be ope
 - [07-B-Confidence-Intervals](https://colab.research.google.com/github/febse/stat/blob/main/07-B-Confidence-Intervals.ipynb)
 - [08-Testing](https://colab.research.google.com/github/febse/stat/blob/main/08-Testing.ipynb)
 - [08-B-Tests-for-the-Mean](https://colab.research.google.com/github/febse/stat/blob/main/08-B-Tests-for-the-Mean.ipynb)
+- [05-Bivariate-Discrete-Distributions](https://colab.research.google.com/github/febse/stat/blob/main/05-Bivariate-Discrete-Distributions.ipynb)
+- [05-C-Independence](https://colab.research.google.com/github/febse/stat/blob/main/05-C-Independence.ipynb)
+- [05-B-Covariance-and-Correlation](https://colab.research.google.com/github/febse/stat/blob/main/05-B-Covariance-and-Correlation.ipynb)
+- [05-D-Prediction](https://colab.research.google.com/github/febse/stat/blob/main/05-D-Prediction.ipynb)
 - [A-01-Two-Faces-of-e](https://colab.research.google.com/github/febse/stat/blob/main/A-01-Two-Faces-of-e.ipynb)
 - [A-02-Reshuffling-Dance-Pairs](https://colab.research.google.com/github/febse/stat/blob/main/A-02-Reshuffling-Dance-Pairs.ipynb)
 

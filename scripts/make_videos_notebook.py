@@ -4,7 +4,7 @@ them to a single notebook (also listed in _quarto.yml).
 Videos are found as ``{{< video path >}}`` and ``{{< cfvideo id >}}`` shortcodes
 in markdown cells.
 Each video is listed under the heading of the notebook it comes from, together
-with the nearest preceding section heading and a link to the source notebook.
+with its own title (or the nearest preceding section heading) and a link to the source notebook.
 """
 import json
 import re
@@ -17,6 +17,9 @@ OUTPUT = "99-Videos.ipynb"
 
 VIDEO = re.compile(r"\{\{<\s*(video|cfvideo)\s+(\S+?)(?:\s[^>]*)?>\}\}")
 HEADING = re.compile(r"^\s{0,3}(#{1,6})\s+(.*?)\s*#*\s*$")
+VIDEO_TITLE = re.compile(r"\{\.video\b[^}]*?title=\"([^\"]+)\"")
+# Review markers: "(YYY) *old* **new**" or "(YYY) **new**"; only the new text is kept.
+REVIEW_MARK = re.compile(r"\(YYY\)\s*(?:\*(?!\*)[^*]+\*\s*)?\*\*(.+?)\*\*")
 DIV_OPENING = re.compile(r"^:{3,}\s*[^\s:]")
 EXPLICIT_ID = re.compile(r"\s*\{[^}]*?#([\w:.-]+)[^}]*\}\s*$")
 
@@ -32,12 +35,24 @@ def slugify(text):
 
 def chapter_notebooks():
     config = yaml.safe_load((ROOT / "_quarto.yml").read_text(encoding="utf-8"))
-    chapters = config["book"]["chapters"]
-    return [c for c in chapters if isinstance(c, str) and c.endswith(".ipynb") and c != OUTPUT]
+
+    def flatten(entries):
+        """List the files in reading order, including those inside parts."""
+        for entry in entries:
+            if isinstance(entry, dict):
+                yield from flatten(entry.get("chapters", []))
+            else:
+                yield entry
+
+    chapters = flatten(config["book"]["chapters"])
+    return [c for c in chapters if c.endswith(".ipynb") and c != OUTPUT]
 
 
 def find_videos(path):
-    """Return (heading, anchor, shortcode, video) tuples in document order."""
+    """Return (title, heading, anchor, shortcode, video) tuples in document order.
+
+    The title is the one of the surrounding ``.video`` box or, without it, the heading.
+    """
     nb = json.loads((ROOT / path).read_text(encoding="utf-8"))
     found = []
     heading = anchor = None
@@ -50,11 +65,12 @@ def find_videos(path):
         # Join shortcodes that are written over several lines.
         text = re.sub(r"\{\{<.*?>\}\}", lambda m: " ".join(m.group(0).split()), text, flags=re.S)
         previous = ""
+        box_title = None
         for line in text.splitlines():
             match = HEADING.match(line)
             # A heading right after an opening ":::{...}" line is a callout title, not a section.
             if match and not DIV_OPENING.match(previous):
-                heading = match.group(2)
+                heading = REVIEW_MARK.sub(r"\1", match.group(2))
                 explicit = EXPLICIT_ID.search(heading)
                 if explicit:
                     anchor = explicit.group(1)
@@ -65,8 +81,13 @@ def find_videos(path):
                     seen[anchor] = count + 1
                     if count:
                         anchor = f"{anchor}-{count}"
+            box = VIDEO_TITLE.search(line)
+            if box:
+                box_title = re.sub(r"^Video:\s*|\s*\(click to expand\)$", "", box.group(1))
+                box_title = box_title[:1].upper() + box_title[1:]
             for shortcode, video in VIDEO.findall(line):
-                found.append((heading, anchor, shortcode, video))
+                found.append((box_title or heading, heading, anchor, shortcode, video))
+                box_title = None
             if line.strip():
                 previous = line.strip()
     return found
@@ -84,8 +105,8 @@ def build_notebook(videos_by_notebook):
         if not videos:
             continue
         cells.append(markdown_cell(f"## {Path(path).stem}"))
-        for heading, anchor, shortcode, video in videos:
-            title = f"### {heading}\n\n" if heading else ""
+        for name, heading, anchor, shortcode, video in videos:
+            title = f"### {name}\n\n" if name else ""
             target = f"{path}#{anchor}" if anchor else path
             label = f"{Path(path).stem}, section \"{heading}\"" if heading else Path(path).stem
             link = f"\n\n[Go to this video in the chapter: {label}]({target})"
