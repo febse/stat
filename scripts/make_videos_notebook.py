@@ -44,7 +44,8 @@ def chapter_notebooks():
             else:
                 yield entry
 
-    chapters = flatten(config["book"]["chapters"])
+    book = config["book"]
+    chapters = flatten(book["chapters"] + book.get("appendices", []))
     return [c for c in chapters if c.endswith(".ipynb") and c != OUTPUT]
 
 
