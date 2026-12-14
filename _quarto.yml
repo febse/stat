@@ -13,50 +13,52 @@ book:
     - index.qmd
     - part: "Probability"
       chapters:
-        - 01-Probability.ipynb
-        - 01-B-Sample-Spaces.ipynb
-        - 02-Counting-Things.ipynb
-        - 02-B-Counting-Practice.ipynb
-        - 03-Conditional-Probability.ipynb
-        - 03-Bayes-Theorem.ipynb
-        - 03-A-Conditional-Probability-Fallacies.ipynb
+        - 01-01-Probability.ipynb
+        - 01-02-Sample-Spaces.ipynb
+        - 01-03-Counting-Things.ipynb
+        - 01-04-Counting-Practice.ipynb
+        - 01-05-Conditional-Probability.ipynb
+        - 01-06-Bayes-Theorem.ipynb
+        - 01-07-Conditional-Probability-Fallacies.ipynb
     - part: "Discrete Random Variables"
       chapters:
-        - 04-A-Discrete-Distributions.ipynb
-        - 04-A-1-Expected-Value-and-CDF.ipynb
-        - 04-A-2-Expected-Value-and-Variance.ipynb
-        - 04-B-Important-Discrete-Distributions.ipynb
-        - 04-B-1-Waiting-Times-and-Rare-Events.ipynb
-        - 04-B-2-Practice-Problems-Discrete-Distributions.ipynb
-        - 04-C-Convolution.ipynb
+        - 02-01-Discrete-Distributions.ipynb
+        - 02-02-Expected-Value-and-CDF.ipynb
+        - 02-03-Expected-Value-and-Variance.ipynb
+        - 02-04-Important-Discrete-Distributions.ipynb
+        - 02-05-Waiting-Times-and-Rare-Events.ipynb
+        - 02-06-Practice-Problems-Discrete-Distributions.ipynb
+        - 02-07-Convolution.ipynb
     - part: "The Law of Large Numbers"
       chapters:
-        - 04-D-Law-Of-Large-Numbers.ipynb
-        - 04-F-Insurance-Pricing.ipynb
+        - 03-01-Law-Of-Large-Numbers.ipynb
+        - 03-02-Insurance-Pricing.ipynb
     # - 04-E-Kidney-Cancer-Counties.ipynb
     - part: "Continuous Distributions"
       chapters:
-        - 06-Continuous-Distributions.ipynb
-        - 06-B-Normal-Distribution.ipynb
-        - 06-C-Exponential-Distribution.ipynb
+        - 04-01-Continuous-Distributions.ipynb
+        - 04-02-Normal-Distribution.ipynb
+        - 04-03-Exponential-Distribution.ipynb
+        - 04-04-Practice-Problems-Continuous-Distributions.ipynb
     - part: "Estimation and Testing"
       chapters:
-        - 07-Estimation.ipynb
-        - 07-B-Confidence-Intervals.ipynb
-        - 08-Testing.ipynb
-        - 08-B-Tests-for-the-Mean.ipynb
+        - 05-01-Estimation.ipynb
+        - 05-02-Confidence-Intervals.ipynb
+        - 05-03-Testing.ipynb
+        - 05-04-Tests-for-the-Mean.ipynb
     - part: "Bivariate Distributions"
       chapters:
-        - 05-Bivariate-Discrete-Distributions.ipynb
-        - 05-C-Independence.ipynb
-        - 05-B-Covariance-and-Correlation.ipynb
-        - 05-D-Prediction.ipynb
+        - 06-01-Bivariate-Discrete-Distributions.ipynb
+        - 06-02-Independence.ipynb
+        - 06-03-Covariance-and-Correlation.ipynb
+        - 06-04-Prediction.ipynb
     - 99-Videos.ipynb
     - references.qmd
 
   appendices:
     - A-01-Two-Faces-of-e.ipynb
     - A-02-Reshuffling-Dance-Pairs.ipynb
+    - A-03-Oral-Exam-Questions.qmd
 
 bibliography: references.bib
 
@@ -75,6 +77,8 @@ format:
         path: video.lua
       - at: pre-ast
         path: rigor.lua
+      - at: pre-ast
+        path: solutions.lua
     html-math-method: katex
     code-fold: true
     code-summary: "Show code"

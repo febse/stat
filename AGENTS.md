@@ -42,7 +42,8 @@ These rules define a lightweight standard for working in courses created from th
 
 ### 2) File and naming conventions
 
-- Prefix content files with a chapter number (e.g., `11-Continuous-Distributions.ipynb`).
+- Name chapters `PP-CC-Name.ipynb`: part number, chapter number within the part, both two digits, in book order
+  (e.g., `04-02-Normal-Distribution.ipynb`). Appendices use `A-CC-Name`.
 - Use descriptive, stable file names; avoid renaming files unless necessary.
 - Put generated outputs in `_site/`; do not hand-edit generated HTML.
 
@@ -84,10 +85,12 @@ These rules define a lightweight standard for working in courses created from th
 - The main text must make sense, and every exercise must be solvable, with all boxes closed.
 - Put a box right after the statement it backs up; theorem statements stay outside it.
 - Solution, hint and video boxes stay as they are.
+- Solutions are `.callout-note` boxes titled "Solution ...". The site shows them only up to the chapter
+  `lastSolutionChapter` in `_variables.yml` (`solutions.lua`); appendices always show them.
 - Algebra that students should be able to follow (e.g. rearranging inequalities into a
   confidence interval) stays in the main text.
 - Theorems used without proof (e.g. Slutsky) are said to be out of scope.
-- So far applied to `04-B-1-Waiting-Times-and-Rare-Events`, `04-D-Law-Of-Large-Numbers`, `05-B-Covariance-and-Correlation`, `06-B-Normal-Distribution`, `07-B-Confidence-Intervals` and `07-Estimation`.
+- So far applied to `02-05-Waiting-Times-and-Rare-Events`, `03-01-Law-Of-Large-Numbers`, `06-03-Covariance-and-Correlation`, `04-02-Normal-Distribution`, `05-02-Confidence-Intervals` and `05-01-Estimation`.
 
 ### 6) Quarto and rendering
 
