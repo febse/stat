@@ -1,6 +1,6 @@
 # Sample Examination Questions {#sec-oral-exam}
 
-You need to be able to understand the basic language such as the probability of an event $P(A)$, what intersections and unions mean and how the probabilities of these sets relate. Furthermore, you need to be familiar with the meaning of $E(X), E(X|A), \text{Var}(X), P(X > a), P(a < X \leq b)$, the standard notation used throughout the exercise classes, to understand some of the questions.
+You need to be able to understand the basic language such as the probability of an event $P(A)$, what intersections (е.г. $A \cap B$) and unions ($A \cup B$) mean and how the probabilities of these sets relate. Furthermore, you need to be familiar with the meaning of $E(X), E(X|A), \text{Var}(X), P(X > a), P(a < X \leq b)$, the standard notation used throughout the exercise classes, to understand some of the questions.
 
 ## Probability (basic questions)
 
