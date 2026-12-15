@@ -23,7 +23,6 @@ You need to be able to understand the basic language such as the probability of 
 -   Construct a sample space for a simple experiment and assign probabilities to the outcomes given a simple description
 -   Given a simple sample space and probability law, calculate probabilities of events and their complements, intersections and unions.
 -   Show the steps necessary to calculate a conditional probability given a sample space and probability law.
--   Calculate probabilities from given conditional probabilities and explain each step.
 -   Determine whether two events are independent given their probabilities and the probability of their intersection.
 -   Calculate a conditional probability given the probability of the intersection and the probability of the condition
 -   Apply the law of total probability to the partition $A$, $A^c$.
