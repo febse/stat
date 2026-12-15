@@ -12,7 +12,7 @@ You need to be able to understand the basic language such as the probability of 
 4.  How are sample space, outcome and event related?
 5.  How are permutations and combinations related? What do they count?
 6.  How are $P(A \mid B)$ and $P(A)$ related?
-7.  How are independence and disjointness related?
+7.  How are independent and mutually exclusive (disjoint) events related?
 8.  How does the law of total probability use conditional probabilities? What must the cases satisfy?
 9.  How does Bayes' theorem follow from the ideas of conditional and total probability, in words?
 10. A reliable test is positive, yet the condition is unlikely. How is this possible?
@@ -20,12 +20,14 @@ You need to be able to understand the basic language such as the probability of 
 
 ### Skills {.unnumbered}
 
-- Explain what a conditional probability is.
-- Calculate probabilities from given conditional probabilities and explain each step.
-- Determine whether two events are independent given their probabilities and the probability of their intersection.
-- Calculate a conditional probability given the probability of the intersection and the probability of the condition
-- Apply the law of total probability to the partition $A$, $A^c$.
-- Apply the chain rule to a simple example, such as drawing several cards or balls without replacement.
+-   Construct a sample space for a simple experiment and assign probabilities to the outcomes given a simple description
+-   Given a simple sample space and probability law, calculate probabilities of events and their complements, intersections and unions.
+-   Show the steps necessary to calculate a conditional probability given a sample space and probability law.
+-   Calculate probabilities from given conditional probabilities and explain each step.
+-   Determine whether two events are independent given their probabilities and the probability of their intersection.
+-   Calculate a conditional probability given the probability of the intersection and the probability of the condition
+-   Apply the law of total probability to the partition $A$, $A^c$.
+-   Apply the chain rule to a simple example, such as drawing several cards or balls without replacement.
 
 ## Discrete Random Variables
 
@@ -33,42 +35,41 @@ You need to be able to understand the basic language such as the probability of 
 
 12. How is a random variable connected to the sample space and its probabilities?
 13. How are the PMF and the CDF related? How do you get one from the other?
-14. How is the expected value related to the average of many observations? Must it be a possible value?
-15. How do expected value and variance describe different things? Compare two games.
+14. How is the expected value related to the average of many observations? Must it be a possible value of the distribution?
+15. How do expected value and variance describe different things?
 16. What happens to mean, variance and standard deviation under $cX$ and $X + c$?
 17. $E(X+Y)$ and $\text{Var}(X+Y)$: which rule needs independence?
 18. How are the Bernoulli and binomial distributions related, including mean and variance?
 19. How are the Poisson mean and variance related to the binomial mean and variance?
 20. Which assumptions make a count binomial? What goes wrong when drawing without replacement?
 21. How do the binomial and geometric distributions differ?
-22. A die showed no six five times. Is a six due? Which assumption settles it?
-23. How is the Poisson distribution related to the binomial? When is it a reasonable probability model?
-24. How do you get the distribution of a sum of two dice, and where is independence used?
+22. How is the Poisson distribution related to the binomial? When is it a reasonable probability model?
+23. How do you get the distribution of a sum of two dice, and where is independence used?
 
 ### Skills {.unnumbered}
 
-- For a simple concrete distribution, explain how the expected value is calculated and what it measures.
-- For the same concrete distribution, explain how the variance is calculated and what it measures.
-- Given some concrete discrete distribution, calculate probabilities such as $P(X = a)$, $P(X < a)$, $P(X > b)$ and $P(a < X < b)$.
-- Calculate the expected value and the variance of a linear combination of random variables, and say which assumption the variance needs.
-- Given the convolution formula, show step by step how the distribution of a sum of two variables is obtained.
-- Given a concrete problem, decide whether a binomial, Poisson or geometric model fits, or explain why none of them does.
-- Given the distribution of a random variable and a transformation function, derive the distribution of the transformed variable
+-   For a simple concrete distribution, explain how the expected value is calculated and what it measures.
+-   For the same concrete distribution, explain how the variance is calculated and what it measures.
+-   Given some concrete discrete distribution, calculate probabilities such as $P(X = a)$, $P(X < a)$, $P(X > b)$ and $P(a < X < b)$.
+-   Calculate the expected value and the variance of a linear combination of random variables, and say which assumption the variance needs.
+-   Given the convolution formula, show step by step how the distribution of a sum of two variables is obtained.
+-   Given a concrete problem, decide whether a binomial, Poisson or geometric model fits, or explain why none of them do.
+-   Given the distribution of a random variable and a transformation function, derive the distribution of the transformed variable
 
 ## The Law of Large Numbers
 
 ### Questions {.unnumbered}
 
 25. What does the law of large numbers say, and how does it support the frequency meaning of probability?
-26. After ten tails in a row, will heads "catch up"? Explain.
-27. Why is the sample average random? Which of the formulas for its mean and variance needs independence?
-28. What does the law of large numbers depend on? Give a case where it fails and explain why it fails.
-29. Why do the smallest groups often show both the highest and the lowest rates?
-30. Given the Chebyshev inequality, explain what it claims.
+26. Why is the sample average random? Which of the formulas for its mean and variance needs independence?
+27. What does the law of large numbers depend on? Give a case where it fails and explain why it fails.
+28. Why do the smallest groups often show both the highest and the lowest rates (averages)?
+29. Given the Chebyshev inequality, explain what it claims.
 
 ### Skills {.unnumbered}
 
-- Given $\mu$ and $\sigma$, use Chebyshev's inequality to calculate a bound on a probability, and explain what the bound says.
+-   Given $\mu$ and $\sigma$, use Chebyshev's inequality (you don't need to remember it exactly) 
+    to calculate a bound on a probability.
 
 ## Continuous Distributions
 
@@ -80,23 +81,22 @@ You need to be able to understand the basic language such as the probability of 
 34. What does standardizing achieve? Does it make a variable normal?
 35. How are quantiles and the CDF related? What does the 0.95 quantile mean in repeated observations?
 36. What does the central limit theorem say, and what does it require? Must the data be normal?
-37. How do the law of large numbers and the central limit theorem complement each other?
-38. Why can a binomial probability for large $n$ be approximated with a normal distribution?
+37. Why can a binomial probability for large $n$ be approximated with a normal distribution?
 
 ### Skills {.unnumbered}
 
-- Explain the relationship between the quantile function and the CDF.
-- Given the graph of a density or of a CDF of a concrete distribution, explain how to find a quantile.
-- Given the graph of a density, explain how to obtain the probability of an interval.
+-   Given a concrete density, explain how to calculate the probability of an interval and find a quantile.
+-   Given the graph of a density or of a CDF of a concrete distribution, explain how to find a quantile.
+-   Given the graph of a density, explain how to obtain the probability of an interval.
 
 ## Estimation and Testing
 
 ### Questions {.unnumbered}
 
 39. How are parameter, estimator and estimate related? Which of them is random?
-40. How is the likelihood related to the probability mass function? What does maximum likelihood choose?
-41. How are the standard deviation of the data and the standard error related?
-42. What does "95% confidence" mean in repeated sampling? Is $p$ in your interval with probability 0.95?
+40. How is the likelihood related to the probability mass function? How does maximum likelihood construct an estimator?
+41. What is the standard error or an estimator? How are the standard deviation of the data and the standard error related?
+42. What does "95% confidence" mean in repeated sampling? Is $p$ in your concrete interval with probability 0.95?
 43. How do sample size, spread and confidence level affect the width of a confidence interval?
 44. How is testing a hypothesis like a court trial?
 45. What does a 5% significance level mean in repeated sampling?
@@ -108,7 +108,10 @@ You need to be able to understand the basic language such as the probability of 
 
 ### Skills {.unnumbered}
 
-- Given a sample mean, a standard deviation, the sample size and a hypothesis, explain how the t-statistic is constructed and why.
-- Given the number of successes in a sample, explain how the p-value is calculated for each of the one-sided hypotheses $H_0: p \leq p_0$ and $H_0: p \geq p_0$, and what it means.
-- Explain what a confidence interval for a mean says.
-- Given the sample mean and its variance, calculate an approximate confidence interval and explain your calculation.
+- Given an estimator, explain how to calculate its bias and variance
+- Given an estimator, its expected value and variance as well as the true parameter, calculate its mean squared error
+- Given an estimator, its expected value and its variance, asses whether it is unbiased and consistent
+-   Given a sample mean, a standard deviation, the sample size and a hypothesis, explain how the t-statistic is constructed and why.
+-   Given the number of successes in a sample, explain how the p-value is calculated for each of the one-sided hypotheses $H_0: p \leq p_0$ and $H_0: p \geq p_0$, and what it means.
+-   Explain what a confidence interval for a mean says
+-   Given the sample mean and its variance, calculate an approximate confidence interval and explain your calculation.
