@@ -1,22 +1,20 @@
 # Sample Examination Questions {#sec-oral-exam}
 
-You need to be able to understand the basic language such as the probability of an event $P(A)$, what intersections and unions mean and 
-how the probabilities of these sets relate. Further, you need to be familiar with the meaning of $E(X), E(X|A), \text{Var}(X), P(X > a), P(a < X \leq b)$,
-the standard notation used throughout the exercise classes, to understand some of the questions.
+You need to be able to understand the basic language such as the probability of an event $P(A)$, what intersections and unions mean and how the probabilities of these sets relate. Furthermore, you need to be familiar with the meaning of $E(X), E(X|A), \text{Var}(X), P(X > a), P(a < X \leq b)$, the standard notation used throughout the exercise classes, to understand some of the questions.
 
 ## Probability (basic questions)
 
 ### Questions {.unnumbered}
 
-1. You read that $P(A) = 0.3$. What does this mean if the experiment can be repeated? What does it say about one trial?
-2. In what way does a probability behave like an area?
-3. How are the probabilities of a union, an intersection and a complement related? When may you simply add probabilities?
-4. How are sample space, outcome and event related?
-5. How are permutations and combinations related? What do they count?
-6. How are $P(A \mid B)$ and $P(A)$ related?
-7. How are independence and disjointness related?
-8. How does the law of total probability use conditional probabilities? What must the cases satisfy?
-9. How does Bayes' theorem follow from the ideas of conditional and total probability, in words?
+1.  You read that $P(A) = 0.3$. What does this mean if the experiment can be repeated? What does it say about one trial?
+2.  In what way does a probability behave like an area?
+3.  How are the probabilities of a union, an intersection and a complement related? When may you simply add probabilities?
+4.  How are sample space, outcome and event related?
+5.  How are permutations and combinations related? What do they count?
+6.  How are $P(A \mid B)$ and $P(A)$ related?
+7.  How are independence and disjointness related?
+8.  How does the law of total probability use conditional probabilities? What must the cases satisfy?
+9.  How does Bayes' theorem follow from the ideas of conditional and total probability, in words?
 10. A reliable test is positive, yet the condition is unlikely. How is this possible?
 11. How do $P(\text{evidence} \mid \text{innocent})$ and $P(\text{innocent} \mid \text{evidence})$ differ?
 
