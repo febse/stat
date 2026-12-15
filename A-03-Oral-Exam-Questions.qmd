@@ -15,8 +15,8 @@ You need to be able to understand the basic language such as the probability of 
 7.  How are independent and mutually exclusive (disjoint) events related?
 8.  How does the law of total probability use conditional probabilities? What must the cases satisfy?
 9.  How does Bayes' theorem follow from the ideas of conditional and total probability, in words?
-10. A reliable test is positive, yet the condition is unlikely. How is this possible?
-11. How do $P(\text{evidence} \mid \text{innocent})$ and $P(\text{innocent} \mid \text{evidence})$ differ?
+10. A reliable test is positive, yet the condition is unlikely. How is this possible? What are false positives, false negatives?
+11. How do $P(\text{evidence} \mid \text{innocent})$ and $P(\text{innocent} \mid \text{evidence})$ differ? What is the prosecutor's fallacy? How is it related to Bayes' theorem?
 
 ### Skills {.unnumbered}
 
@@ -27,6 +27,8 @@ You need to be able to understand the basic language such as the probability of 
 -   Calculate a conditional probability given the probability of the intersection and the probability of the condition
 -   Apply the law of total probability to the partition $A$, $A^c$.
 -   Apply the chain rule to a simple example, such as drawing several cards or balls without replacement.
+-   Apply Bayes' theorem to a simple example, such as a medical test or a crime scene investigation, and explain the result in words.
+-   Given a simple description of a situation, decide whether the prosecutor's fallacy is being made and explain why.
 
 ## Discrete Random Variables
 
@@ -53,7 +55,7 @@ You need to be able to understand the basic language such as the probability of 
 -   Calculate the expected value and the variance of a linear combination of random variables, and say which assumption the variance needs.
 -   Given the convolution formula, show step by step how the distribution of a sum of two variables is obtained.
 -   Given a concrete problem, decide whether a binomial, Poisson or geometric model fits, or explain why none of them do.
--   Given the distribution of a random variable and a transformation function, derive the distribution of the transformed variable
+-   Given a concrete distribution of a random variable and a transformation function, derive the distribution of the transformed variable
 
 ## The Law of Large Numbers
 
@@ -100,10 +102,10 @@ You need to be able to understand the basic language such as the probability of 
 44. How is testing a hypothesis like a court trial?
 45. What does a 5% significance level mean in repeated sampling?
 46. How are Type I error, Type II error, power and sample size related?
-47. What is a p-value? Which conditional probability is it, and which is it not?
+47. What is a p-value? Is it a probability that the null hypothesis is true? How is it related to the significance level?
 48. "We did not reject $H_0$." Why does this not show that $H_0$ is true?
 49. How is the sampling distribution of the mean related to the t-test? Where does the central limit theorem enter?
-50. How is a two-sided test related to a confidence interval? When is a one-sided test appropriate?
+50. How is a two-sided test related to a confidence interval?
 
 ### Skills {.unnumbered}
 
@@ -114,3 +116,4 @@ You need to be able to understand the basic language such as the probability of 
 -   Given the number of successes in a sample, explain how the p-value is calculated for each of the one-sided hypotheses $H_0: p \leq p_0$ and $H_0: p \geq p_0$, and what it means.
 -   Explain what a confidence interval for a mean says
 -   Given the sample mean and its variance, calculate an approximate confidence interval and explain your calculation.
+  
