@@ -1,0 +1,24 @@
+<!-- Google Analytics, loaded only after the visitor accepts tracking cookies
+     (cookie-consent in _quarto.yml). Quarto's own google-analytics option would load
+     gtag.js before the choice, so it is not used. -->
+<script type="text/plain" cookie-consent="tracking">
+var gaScript = document.createElement('script');
+gaScript.async = true;
+gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-E83F2C14MP';
+document.head.appendChild(gaScript);
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-E83F2C14MP', { 'anonymize_ip': true });
+</script>
+<!-- The "Cookie Preferences" link in the footer: Quarto rewrites the link after the consent
+     library has bound it, so it would only jump to the top of the page. -->
+<script>
+document.addEventListener('click', function (event) {
+  var link = event.target.closest('#open_preferences_center');
+  if (link && window.cookieconsent && window.cookieconsent.openPreferencesCenter) {
+    event.preventDefault();
+    window.cookieconsent.openPreferencesCenter();
+  }
+});
+</script>

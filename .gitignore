@@ -51,6 +51,8 @@ vignettes/*.pdf
 
 /.quarto/
 *.html
+# Google Analytics and cookie consent, included in every page (_quarto.yml)
+!/analytics.html
 figure-html/
 libs/
 
