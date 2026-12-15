@@ -9,6 +9,13 @@ book:
   author: "Boyko Amarov"
   date: last-modified
 
+  # Google Analytics (G-E83F2C14MP) is in analytics.html, gated by the consent banner.
+  # express: nothing is tracked until the visitor accepts.
+  cookie-consent:
+    type: express
+    style: simple
+    palette: light
+
   sidebar:
     collapse-level: 1
 
@@ -76,6 +83,7 @@ format:
   html:
     theme: cosmo
     css: video.css
+    include-in-header: analytics.html
     filters:
       - at: pre-ast
         path: video.lua

@@ -5,7 +5,7 @@ comparing the sentence with the rendered figure.
 
 ## Names a colour
 
-- [ ] **07-B Confidence intervals**, below the confidence intervals. **Text changed (YYY).**
+- [ ] **07-B Confidence intervals**, below the confidence intervals. **Text changed.**
   "the blue intervals with a circle contain the true value and the vermillion (red-orange) ones
   with a cross do not" and "about 47 or 48 that contain it".
   Figure: blue circles, vermillion crosses, true p as a black dashed line.
