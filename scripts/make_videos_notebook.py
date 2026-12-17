@@ -94,14 +94,27 @@ def find_videos(path):
     return found
 
 
-def markdown_cell(text):
+def text_cell(cell_type, text):
     lines = text.split("\n")
     source = [line + "\n" for line in lines[:-1]] + [lines[-1]]
-    return {"cell_type": "markdown", "metadata": {}, "source": source}
+    return {"cell_type": cell_type, "metadata": {}, "source": source}
+
+
+def markdown_cell(text):
+    return text_cell("markdown", text)
+
+
+def raw_cell(text):
+    return text_cell("raw", text)
 
 
 def build_notebook(videos_by_notebook):
-    cells = [markdown_cell("# Videos\n\nAll videos used in the notebooks, collected in one place.")]
+    # Quarto drops the attributes of a notebook's first heading, so the title is front matter.
+    # It reads attributes in a title only if the title starts with "#".
+    cells = [
+        raw_cell('---\ntitle: "# Videos {.unnumbered}"\n---'),
+        markdown_cell("All videos used in the notebooks, collected in one place."),
+    ]
     for path, videos in videos_by_notebook.items():
         if not videos:
             continue
