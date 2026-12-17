@@ -85,6 +85,7 @@ def find_videos(path):
             box = VIDEO_TITLE.search(line)
             if box:
                 box_title = re.sub(r"^Video:\s*|\s*\(click to expand\)$", "", box.group(1))
+                box_title = box_title.replace("(optional, click to expand)", "(optional)")
                 box_title = box_title[:1].upper() + box_title[1:]
             for shortcode, video in VIDEO.findall(line):
                 found.append((box_title or heading, heading, anchor, shortcode, video))
