@@ -86,9 +86,13 @@ format:
     include-in-header: analytics.html
     filters:
       - at: pre-ast
+        path: notes.lua
+      - at: pre-ast
         path: video.lua
       - at: pre-ast
         path: rigor.lua
+      - at: pre-ast
+        path: history.lua
       - at: pre-ast
         path: solutions.lua
     html-math-method: katex

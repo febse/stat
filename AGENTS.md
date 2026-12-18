@@ -84,6 +84,8 @@ These rules define a lightweight standard for working in courses created from th
   title names only the topic.
 - The main text must make sense, and every exercise must be solvable, with all boxes closed.
 - Put a box right after the statement it backs up; theorem statements stay outside it.
+- `::: {.history title="..."}` boxes (clock icon, `history.lua`): optional historical notes, collapsed.
+- Author notes `(XXX, ...)` are removed from the rendered pages by `notes.lua`; keep each note within one paragraph.
 - Solution, hint and video boxes stay as they are.
 - Solutions are `.callout-note` boxes titled "Solution ...". The site shows them only up to the chapter
   `lastSolutionChapter` in `_variables.yml` (`solutions.lua`); appendices always show them.
