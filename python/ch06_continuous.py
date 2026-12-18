@@ -6,12 +6,39 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy import stats
 
-from plot_theme import BAR, C_BLUE, C_VERMILLION, FAINT, REF
+from plot_theme import BAR, C_BLUE, C_VERMILLION, FAINT, INK, MEAN, REF
 
 
 def uniform_draws(size=10, seed=42):
     """Random values from the uniform distribution on [-1, 1]."""
     return np.random.default_rng(seed=seed).uniform(low=-1, high=1, size=size)
+
+
+def heights(size=1000, mean=170, sd=10, seed=7):
+    """Simulated adult heights in cm."""
+    return np.random.default_rng(seed=seed).normal(mean, sd, size)
+
+
+def plot_standardized_heights(sample, mean=170, sd=10):
+    """Histogram of heights (cm) next to the standardized heights, with the center and +-1 sd."""
+    standardized = (sample - mean) / sd
+    fig, axes = plt.subplots(1, 2, figsize=(10, 3.6))
+    for ax, values, center, spread, xlabel, title in (
+        (axes[0], sample, mean, sd, "Height (cm)", "Height in centimetres"),
+        (axes[1], standardized, 0, 1, "Standardized height (standard deviations)", "Standardized height"),
+    ):
+        counts, _, _ = ax.hist(values, bins=np.linspace(center - 4 * spread, center + 4 * spread, 33), color=C_BLUE, **BAR)
+        level = 0.5 * counts.max()
+        ax.axvline(center, **MEAN)
+        ax.hlines(level, center - spread, center + spread, color=INK, linewidth=2)
+        ax.set_xlim(center - 4 * spread, center + 4 * spread)
+        ax.set_xlabel(xlabel)
+        ax.set_ylabel("Number of persons")
+        ax.set_title(title)
+    axes[0].annotate("1 sd = 10 cm", (mean, 0.5 * axes[0].get_ylim()[1]), (0, 6), textcoords="offset points", ha="center", va="bottom", color=INK, bbox=dict(facecolor="white", edgecolor="none", pad=1.5))
+    axes[1].annotate("1 sd = 1", (0, 0.5 * axes[1].get_ylim()[1]), (0, 6), textcoords="offset points", ha="center", va="bottom", color=INK, bbox=dict(facecolor="white", edgecolor="none", pad=1.5))
+    fig.tight_layout()
+    return fig
 
 
 def weight_sums(num_samples=10_000, group_size=6, mean=80, sd=15, seed=2024):
