@@ -73,6 +73,13 @@ book:
 
 bibliography: references.bib
 
+# Videos have their own counter: `::: {#video-id title="..."}` (video.lua), cited as @video-id.
+crossref:
+  custom:
+    - kind: float
+      key: video
+      reference-prefix: Video
+
 filters:
   - cfvideo
 

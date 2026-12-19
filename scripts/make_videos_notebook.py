@@ -4,7 +4,8 @@ them to a single notebook (also listed in _quarto.yml).
 Videos are found as ``{{< video path >}}`` and ``{{< cfvideo id >}}`` shortcodes
 in markdown cells.
 Each video is listed under the heading of the notebook it comes from, together
-with its own title (or the nearest preceding section heading) and a link to the source notebook.
+with the title of its video box (``::: {#video-name title="..."}``) (or the nearest preceding section heading) and a link to
+the video in the source notebook.
 """
 import json
 import re
@@ -17,7 +18,9 @@ OUTPUT = "99-Videos.ipynb"
 
 VIDEO = re.compile(r"\{\{<\s*(video|cfvideo)\s+(\S+?)(?:\s[^>]*)?>\}\}")
 HEADING = re.compile(r"^\s{0,3}(#{1,6})\s+(.*?)\s*#*\s*$")
-VIDEO_TITLE = re.compile(r"\{\.video\b[^}]*?title=\"([^\"]+)\"")
+VIDEO_BOX = re.compile(r"^:{3,}\s*\{([^}]*#video-[^}]*)\}")
+BOX_ID = re.compile(r"#(video-[\w:.-]+)")
+BOX_TITLE = re.compile(r'title="([^"]+)"')
 # Review markers: "(YYY) *old* **new**" or "(YYY) **new**"; only the new text is kept.
 REVIEW_MARK = re.compile(r"\(YYY\)\s*(?:\*(?!\*)[^*]+\*\s*)?\*\*(.+?)\*\*")
 DIV_OPENING = re.compile(r"^:{3,}\s*[^\s:]")
@@ -52,7 +55,8 @@ def chapter_notebooks():
 def find_videos(path):
     """Return (title, heading, anchor, shortcode, video) tuples in document order.
 
-    The title is the one of the surrounding ``.video`` box or, without it, the heading.
+    The title is the one of the surrounding video box or, without it, the heading.
+    The anchor is the id of the box (the video itself) or, without it, the heading's.
     """
     nb = json.loads((ROOT / path).read_text(encoding="utf-8"))
     found = []
@@ -66,7 +70,7 @@ def find_videos(path):
         # Join shortcodes that are written over several lines.
         text = re.sub(r"\{\{<.*?>\}\}", lambda m: " ".join(m.group(0).split()), text, flags=re.S)
         previous = ""
-        box_title = None
+        box_title = box_id = None
         for line in text.splitlines():
             match = HEADING.match(line)
             # A heading right after an opening ":::{...}" line is a callout title, not a section.
@@ -82,14 +86,17 @@ def find_videos(path):
                     seen[anchor] = count + 1
                     if count:
                         anchor = f"{anchor}-{count}"
-            box = VIDEO_TITLE.search(line)
+            box = VIDEO_BOX.search(line)
             if box:
-                box_title = re.sub(r"^Video:\s*|\s*\(click to expand\)$", "", box.group(1))
-                box_title = box_title.replace("(optional, click to expand)", "(optional)")
-                box_title = box_title[:1].upper() + box_title[1:]
+                title = BOX_TITLE.search(box.group(1))
+                box_title = title.group(1) if title else None
+                if box_title and 'optional="true"' in box.group(1):
+                    box_title += " (optional)"
+                box_id = BOX_ID.search(box.group(1))
+                box_id = box_id.group(1) if box_id else None
             for shortcode, video in VIDEO.findall(line):
-                found.append((box_title or heading, heading, anchor, shortcode, video))
-                box_title = None
+                found.append((box_title or heading, heading, box_id or anchor, shortcode, video))
+                box_title = box_id = None
             if line.strip():
                 previous = line.strip()
     return found
@@ -124,7 +131,7 @@ def build_notebook(videos_by_notebook):
             title = f"### {name}\n\n" if name else ""
             target = f"{path}#{anchor}" if anchor else path
             label = f"{Path(path).stem}, section \"{heading}\"" if heading else Path(path).stem
-            link = f"\n\n[Go to this video in the chapter: {label}]({target})"
+            link = f"\n\n[Context: {label}]({target})"
             cells.append(markdown_cell(f"{title}{{{{< {shortcode} {video} >}}}}{link}"))
     return {
         "cells": cells,

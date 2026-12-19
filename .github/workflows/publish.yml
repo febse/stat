@@ -33,6 +33,8 @@ jobs:
         
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9
 
       - name: Install Quarto extensions
         run: grep -v '^#' quarto-extensions.txt | grep . | xargs -n1 quarto add --no-prompt

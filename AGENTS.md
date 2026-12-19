@@ -87,6 +87,12 @@ These rules define a lightweight standard for working in courses created from th
 - `::: {.history title="..."}` boxes (clock icon, `history.lua`): optional historical notes, collapsed.
 - Author notes `(XXX, ...)` are removed from the rendered pages by `notes.lua`; keep each note within one paragraph.
 - Solution, hint and video boxes stay as they are.
+- Video boxes: `::: {#video-name title="..."}`, then the `cfvideo` shortcode, then `:::`. One video per box.
+  The `video-` id prefix plus a title makes it a video box; no `.video` class is needed.
+  The title is written once: `video.lua` uses it as the box heading and as the caption, and
+  `scripts/make_videos_notebook.py` uses it on the Videos page. Videos have their own counter
+  (`crossref: custom` in `_quarto.yml`); cite them as `@video-name`. Add `optional="true"` for optional videos.
+  Regenerate `99-Videos.ipynb` with the script; do not edit it by hand.
 - Solutions are `.callout-note` boxes titled "Solution ...". The site shows them only up to the chapter
   `lastSolutionChapter` in `_variables.yml` (`solutions.lua`); appendices always show them.
 - Algebra that students should be able to follow (e.g. rearranging inequalities into a
