@@ -25,6 +25,8 @@ management and GitHub Actions for CI build checks and GitHub Pages publishing.
 - `class/` — classroom versions of the notebooks, maintained by hand (not generated).
 - `python/` — simulations, one module per chapter; chapters call them from hidden cells and
   show only figures and tables.
+- `boyko/quarto-courses` extension (installed into `_extensions/`) — the course filters (`notes.lua`, `video-box.lua`, `boxes.lua` for rigor/history, `solutions.lua`) and `courses.css`; enabled by `filters: - courses` in `_quarto.yml`.
+- `figures.css` — project CSS (figure scaling).
 - `_variables.yml` — reusable Quarto variables (site URL, repo links).
 - `references.qmd` / `references.bib` — bibliography.
 - `.github/workflows/pr-build.yml` — renders the book on every PR to `main` as a build check.
@@ -84,12 +86,12 @@ These rules define a lightweight standard for working in courses created from th
   title names only the topic.
 - The main text must make sense, and every exercise must be solvable, with all boxes closed.
 - Put a box right after the statement it backs up; theorem statements stay outside it.
-- `::: {.history title="..."}` boxes (clock icon, `history.lua`): optional historical notes, collapsed.
+- `::: {.history title="..."}` boxes (clock icon, `boxes.lua`): optional historical notes, collapsed.
 - Author notes `(XXX, ...)` are removed from the rendered pages by `notes.lua`; keep each note within one paragraph.
 - Solution, hint and video boxes stay as they are.
 - Video boxes: `::: {#video-name title="..."}`, then the `cfvideo` shortcode, then `:::`. One video per box.
   The `video-` id prefix plus a title makes it a video box; no `.video` class is needed.
-  The title is written once: `video.lua` uses it as the box heading and as the caption, and
+  The title is written once: `video-box.lua` uses it as the box heading and as the caption, and
   `scripts/make_videos_notebook.py` uses it on the Videos page. Videos have their own counter
   (`crossref: custom` in `_quarto.yml`); cite them as `@video-name`. Add `optional="true"` for optional videos.
   Regenerate `99-Videos.ipynb` with the script; do not edit it by hand.
