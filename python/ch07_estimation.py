@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import binom, norm
 
-from plot_theme import BAR, C_BLUE, C_VERMILLION, REF
+from course_lib.plot_theme import BAR, C_BLUE, C_VERMILLION, REF
 
 
 def plot_likelihood(k=300, n=1000):

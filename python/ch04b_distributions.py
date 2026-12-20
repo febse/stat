@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import seaborn as sns
 
-from plot_theme import BAR
+from course_lib.plot_theme import BAR
 
 
 def plot_binomial_sample(n=6, p=0.3, size=1000, seed=1234):

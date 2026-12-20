@@ -1,6 +1,0 @@
-/* Scale wide code-cell figures down to the text column instead of cutting them off */
-img.figure-img {
-  max-width: 100%;
-  height: auto;
-}
-

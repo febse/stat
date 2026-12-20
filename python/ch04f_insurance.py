@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from plot_theme import C_BLUE, C_ORANGE
+from course_lib.plot_theme import C_BLUE, C_ORANGE
 
 
 def policies(z):

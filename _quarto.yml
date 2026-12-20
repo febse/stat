@@ -1,24 +1,14 @@
 project:
-  type: book
-  output-dir: _site
+  type: courses
   resources:
     - posters
 
 book:
   title: "Introduction to Statistics"
   author: "Boyko Amarov"
-  date: last-modified
 
-  # Google Analytics (G-E83F2C14MP) is in analytics.html, gated by the consent banner.
-  # express: nothing is tracked until the visitor accepts.
-  cookie-consent:
-    type: express
-    style: simple
-    palette: light
-
-  sidebar:
-    collapse-level: 1
-
+  # Google Analytics (G-E83F2C14MP) is in analytics.html, gated by the consent banner
+  # (cookie-consent comes from the courses project type).
   chapters:
     - index.qmd
     - part: "Probability"
@@ -71,35 +61,11 @@ book:
     - A-02-Reshuffling-Dance-Pairs.ipynb
     - A-03-Oral-Exam-Questions.qmd
 
-bibliography: references.bib
-
-# Videos have their own counter: `::: {#video-id title="..."}` (courses extension, video-box.lua), cited as @video-id.
-crossref:
-  custom:
-    - kind: float
-      key: video
-      reference-prefix: Video
-
-filters:
-  - cfvideo
-  - courses
-
-videos-url: "https://manim-videos.manim-videos.workers.dev/videos/{id}.mp4"
 videos-poster-default: posters/default.svg
 
 format:
   html:
-    theme: cosmo
-    css: figures.css
     include-in-header: analytics.html
-    html-math-method: katex
-    code-fold: true
-    code-summary: "Show code"
-
-editor: visual
 
 profile:
   default: development
-
-execute:
-  enabled: true

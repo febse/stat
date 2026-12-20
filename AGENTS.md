@@ -21,16 +21,16 @@ management and GitHub Actions for CI build checks and GitHub Pages publishing.
 ## Structure
 
 - `index.qmd` — book landing page.
-- `_quarto.yml` — Quarto book configuration.
+- `_quarto.yml` — Quarto book configuration: only course-specific values (title, author, chapters); the shared settings come from the `courses` project type (`project: type: courses`).
 - `class/` — classroom versions of the notebooks, maintained by hand (not generated).
-- `python/` — simulations, one module per chapter; chapters call them from hidden cells and
+- `python/` — simulations, one module per chapter (shared code comes from `febse/course-lib`, pinned in `pyproject.toml`); chapters call them from hidden cells and
   show only figures and tables.
-- `boyko/quarto-courses` extension (installed into `_extensions/`) — the course filters (`notes.lua`, `video-box.lua`, `boxes.lua` for rigor/history, `solutions.lua`) and `courses.css`; enabled by `filters: - courses` in `_quarto.yml`.
+- `febse/quarto-courses` extension (installed into `_extensions/`) — the course filters (`notes.lua`, `video-box.lua`, `boxes.lua` for rigor/history, `solutions.lua`) and `courses.css`; enabled by `filters: - courses` in `_quarto.yml`.
 - `figures.css` — project CSS (figure scaling).
 - `_variables.yml` — reusable Quarto variables (site URL, repo links).
 - `references.qmd` / `references.bib` — bibliography.
-- `.github/workflows/pr-build.yml` — renders the book on every PR to `main` as a build check.
-- `.github/workflows/publish.yml` — renders and publishes the book to GitHub Pages on push to `main`.
+- `.github/workflows/pr-build.yml` — stub that calls the reusable build workflow of `febse/course-workflows` (renders the book on every PR to `main`).
+- `.github/workflows/publish.yml` — stub that calls the reusable publish workflow of `febse/course-workflows` (renders and publishes to GitHub Pages on push to `main`). Quarto version and options are inputs there.
 - `pyproject.toml` / `environment.yml` — Python dependencies (uv / conda).
 
 ## Project Rules
@@ -66,7 +66,7 @@ These rules define a lightweight standard for working in courses created from th
 
 ### Plot style
 
-- Every chapter with figures loads `python/plot_theme.py` in a hidden cell before the first figure.
+- Every chapter with figures loads `course_lib.plot_theme` (`febse/course-lib`) in a hidden cell before the first figure.
 - Use its names (`C_BLUE`, `C_ORANGE`, `MEAN`, `REF`, `BAR`, `SCATTER`, `MARKERS`, `SEQ`, ...); no literal colours in chapters or modules.
 - Vermillion is for emphasis only (mean, model curve, highlighted area), not for a data series.
 
@@ -83,11 +83,11 @@ These rules define a lightweight standard for working in courses created from th
   or number, a short "why".
 - `::: {.rigor title="..."}` boxes hold the more rigorous tier (calculus level); the title names only the topic.
   Box syntax and the other course filters (history, notes, video, solutions) are described in the
-  `boyko/quarto-courses` extension (`AGENTS.md` in its repo).
+  `febse/quarto-courses` extension (`AGENTS.md` in its repo).
 - The main text must make sense, and every exercise must be solvable, with all boxes closed.
 - Put a box right after the statement it backs up; theorem statements stay outside it.
-- Video boxes follow the extension's rules. `scripts/make_videos_notebook.py` uses the box titles for the
-  Videos page; regenerate `99-Videos.ipynb` with the script and do not edit it by hand.
+- Video boxes follow the extension's rules. `uv run course-videos` (from `course-lib`) uses the box titles for the
+  Videos page; regenerate `99-Videos.ipynb` with it and do not edit it by hand. `uv run course-strip-metadata *.ipynb` cleans notebooks after a render.
 - Solutions are shown only up to `lastSolutionChapter` in `_variables.yml`; appendices always show them.
 - Solution, hint and video boxes stay as they are.
 - Algebra that students should be able to follow (e.g. rearranging inequalities into a

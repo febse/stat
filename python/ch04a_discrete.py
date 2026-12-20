@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 
-from plot_theme import BAR, C_BLUE, C_ORANGE
+from course_lib.plot_theme import BAR, C_BLUE, C_ORANGE
 
 
 def coin_game(n_games=1000, seed=42):

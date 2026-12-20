@@ -1,6 +1,6 @@
 # Verify: text that refers to a colour, shape or line of a figure
 
-Written after the figures moved to the common style (`python/plot_theme.py`). Tick an entry after
+Written after the figures moved to the common style (`course_lib.plot_theme`). Tick an entry after
 comparing the sentence with the rendered figure.
 
 ## Names a colour

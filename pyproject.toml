@@ -5,6 +5,7 @@ description = "Introductory Statistics course materials"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "course-lib",
     "jupyter>=1.1.1",
     "matplotlib-venn>=1.1.2",
     "numpy>=2.4.0",
@@ -13,4 +14,12 @@ dependencies = [
     "scipy>=1.16.3",
     "seaborn>=0.13.2",
     "yml>=0.0.1",
+]
+
+[tool.uv.sources]
+course-lib = { git = "https://github.com/febse/course-lib", tag = "v0.1.0" }
+
+[dependency-groups]
+dev = [
+    "actionlint-py>=1.7.12.25",
 ]

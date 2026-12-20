@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from plot_theme import MEAN, SCATTER
+from course_lib.plot_theme import MEAN, SCATTER
 
 
 def plot_running_means(number_of_rolls=2000, number_of_series=5, seed=42):

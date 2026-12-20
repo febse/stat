@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy import stats
 
-from plot_theme import BAR, C_BLUE, C_VERMILLION, FAINT, INK, MEAN, REF
+from course_lib.plot_theme import BAR, C_BLUE, C_VERMILLION, FAINT, INK, MEAN, REF
 
 
 def uniform_draws(size=10, seed=42):
