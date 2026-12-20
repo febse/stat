@@ -325,8 +325,8 @@ wheels = [
 
 [[package]]
 name = "course-lib"
-version = "0.1.0"
-source = { git = "https://github.com/febse/course-lib?tag=v0.1.0#54d4f484d05cdfa07f970d85559587d183f0fd9f" }
+version = "0.2.0"
+source = { git = "https://github.com/febse/course-lib?tag=v0.2.0#6f774fbeda5675386ed6b34f02cdc71f151004e2" }
 dependencies = [
     { name = "matplotlib" },
     { name = "pyyaml" },
@@ -1826,7 +1826,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "course-lib", git = "https://github.com/febse/course-lib?tag=v0.1.0" },
+    { name = "course-lib", git = "https://github.com/febse/course-lib?tag=v0.2.0" },
     { name = "jupyter", specifier = ">=1.1.1" },
     { name = "matplotlib-venn", specifier = ">=1.1.2" },
     { name = "numpy", specifier = ">=2.4.0" },

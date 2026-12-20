@@ -7,8 +7,13 @@ book:
   title: "Introduction to Statistics"
   author: "Boyko Amarov"
 
-  # Google Analytics (G-E83F2C14MP) is in analytics.html, gated by the consent banner
-  # (cookie-consent comes from the courses project type).
+  # Google Analytics (G-E83F2C14MP) is in analytics.html, gated by the consent banner.
+  # express: nothing is tracked until the visitor accepts.
+  cookie-consent:
+    type: express
+    style: simple
+    palette: light
+
   chapters:
     - index.qmd
     - part: "Probability"
@@ -62,6 +67,9 @@ book:
     - A-03-Oral-Exam-Questions.qmd
 
 videos-poster-default: posters/default.svg
+
+execute:
+  enabled: true
 
 format:
   html:

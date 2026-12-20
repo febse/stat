@@ -17,7 +17,7 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-course-lib = { git = "https://github.com/febse/course-lib", tag = "v0.1.0" }
+course-lib = { git = "https://github.com/febse/course-lib", tag = "v0.2.0" }
 
 [dependency-groups]
 dev = [

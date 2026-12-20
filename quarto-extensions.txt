@@ -5,4 +5,4 @@
 #   tmp=$(mktemp -d); (cd "$tmp" && grep -v '^#' "$OLDPWD/quarto-extensions.txt" | grep . | xargs -n1 quarto add --no-prompt)
 #   mkdir -p _extensions && cp -r "$tmp/_extensions/." _extensions/
 boyko/quarto-cfvideo@v1.1.0
-febse/quarto-courses@v1.1.1
+febse/quarto-courses@v1.2.1
