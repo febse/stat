@@ -8,12 +8,22 @@
 ![](./figures/qr_code.png)
 :::
 
+## Schedule
+
+- Wed 09:30-11:45 in room 215k
+- Fri 12:15-14:45 in room 215k
+
+## Grading
+
+The questions and skills to prepare for the oral examination are listed in @sec-oral-exam.
+
+
 ## Two Levels of Detail
 
 The main text gives the intuition: what a result says, when it applies and why it is plausible. Read it first. It is all you need to follow the chapters and to solve the exercises.
 
 Purple boxes with a Σ icon are more rigorous: they contain the technical details, such as precise definitions, derivations and proofs. They are closed by default and you can skip
-then on first reading.
+them on first reading.
 
 ## Interactive Demos
 
@@ -31,7 +41,7 @@ then on first reading.
 
 Each notebook can be opened directly in Google Colab. For some chapters the link opens the shorter version used in class. All videos are collected in [Videos](99-Videos.ipynb).
 
-- [01-01-Probability](https://colab.research.google.com/github/febse/stat/blob/main/class/01-01-Probability.ipynb)
+<!-- - [01-01-Probability](https://colab.research.google.com/github/febse/stat/blob/main/class/01-01-Probability.ipynb)
 - [01-02-Sample-Spaces](https://colab.research.google.com/github/febse/stat/blob/main/01-02-Sample-Spaces.ipynb)
 - [01-03-Counting-Things](https://colab.research.google.com/github/febse/stat/blob/main/class/01-03-Counting-Things.ipynb)
 - [01-04-Counting-Practice](https://colab.research.google.com/github/febse/stat/blob/main/01-04-Counting-Practice.ipynb)
@@ -61,17 +71,9 @@ Each notebook can be opened directly in Google Colab. For some chapters the link
 - [06-03-Covariance-and-Correlation](https://colab.research.google.com/github/febse/stat/blob/main/06-03-Covariance-and-Correlation.ipynb)
 - [06-04-Prediction](https://colab.research.google.com/github/febse/stat/blob/main/06-04-Prediction.ipynb)
 - [A-01-Two-Faces-of-e](https://colab.research.google.com/github/febse/stat/blob/main/A-01-Two-Faces-of-e.ipynb)
-- [A-02-Reshuffling-Dance-Pairs](https://colab.research.google.com/github/febse/stat/blob/main/A-02-Reshuffling-Dance-Pairs.ipynb)
+- [A-02-Reshuffling-Dance-Pairs](https://colab.research.google.com/github/febse/stat/blob/main/A-02-Reshuffling-Dance-Pairs.ipynb) -->
 
-## Schedule
 
-- Wed 09:30-11:45 in room 215k
-- Fri 12:15-14:45 in room 215k
+<!-- ## Google Account
 
-## Grading
-
-The questions and skills to prepare for the oral examination are listed in @sec-oral-exam.
-
-## Google Account
-
-Some of the examples will be implemented in Python through Jupyter notebooks. We recommend using Google Colab to run them. You will need a Google account to use Google Colab. If you don't have one, please register: <https://accounts.google.com/signup>.
+Some of the examples will be implemented in Python through Jupyter notebooks. We recommend using Google Colab to run them. You will need a Google account to use Google Colab. If you don't have one, please register: <https://accounts.google.com/signup>. -->
