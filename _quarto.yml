@@ -73,7 +73,7 @@ book:
 
 bibliography: references.bib
 
-# Videos have their own counter: `::: {#video-id title="..."}` (video.lua), cited as @video-id.
+# Videos have their own counter: `::: {#video-id title="..."}` (courses extension, video-box.lua), cited as @video-id.
 crossref:
   custom:
     - kind: float
@@ -82,6 +82,7 @@ crossref:
 
 filters:
   - cfvideo
+  - courses
 
 videos-url: "https://manim-videos.manim-videos.workers.dev/videos/{id}.mp4"
 videos-poster-default: posters/default.svg
@@ -89,19 +90,8 @@ videos-poster-default: posters/default.svg
 format:
   html:
     theme: cosmo
-    css: video.css
+    css: figures.css
     include-in-header: analytics.html
-    filters:
-      - at: pre-ast
-        path: notes.lua
-      - at: pre-ast
-        path: video.lua
-      - at: pre-ast
-        path: rigor.lua
-      - at: pre-ast
-        path: history.lua
-      - at: pre-ast
-        path: solutions.lua
     html-math-method: katex
     code-fold: true
     code-summary: "Show code"
