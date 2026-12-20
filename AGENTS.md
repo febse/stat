@@ -81,22 +81,15 @@ These rules define a lightweight standard for working in courses created from th
 
 - Main text (intuitive): definitions and theorem statements, conditions in plain words, a figure
   or number, a short "why".
-- `::: {.rigor title="..."}` boxes (more rigorous, calculus level): precise definitions,
-  derivations, proofs, edge cases, error bounds. The purple Σ icon marks the tier, so the
-  title names only the topic.
+- `::: {.rigor title="..."}` boxes hold the more rigorous tier (calculus level); the title names only the topic.
+  Box syntax and the other course filters (history, notes, video, solutions) are described in the
+  `boyko/quarto-courses` extension (`AGENTS.md` in its repo).
 - The main text must make sense, and every exercise must be solvable, with all boxes closed.
 - Put a box right after the statement it backs up; theorem statements stay outside it.
-- `::: {.history title="..."}` boxes (clock icon, `boxes.lua`): optional historical notes, collapsed.
-- Author notes `(XXX, ...)` are removed from the rendered pages by `notes.lua`; keep each note within one paragraph.
+- Video boxes follow the extension's rules. `scripts/make_videos_notebook.py` uses the box titles for the
+  Videos page; regenerate `99-Videos.ipynb` with the script and do not edit it by hand.
+- Solutions are shown only up to `lastSolutionChapter` in `_variables.yml`; appendices always show them.
 - Solution, hint and video boxes stay as they are.
-- Video boxes: `::: {#video-name title="..."}`, then the `cfvideo` shortcode, then `:::`. One video per box.
-  The `video-` id prefix plus a title makes it a video box; no `.video` class is needed.
-  The title is written once: `video-box.lua` uses it as the box heading and as the caption, and
-  `scripts/make_videos_notebook.py` uses it on the Videos page. Videos have their own counter
-  (`crossref: custom` in `_quarto.yml`); cite them as `@video-name`. Add `optional="true"` for optional videos.
-  Regenerate `99-Videos.ipynb` with the script; do not edit it by hand.
-- Solutions are `.callout-note` boxes titled "Solution ...". The site shows them only up to the chapter
-  `lastSolutionChapter` in `_variables.yml` (`solutions.lua`); appendices always show them.
 - Algebra that students should be able to follow (e.g. rearranging inequalities into a
   confidence interval) stays in the main text.
 - Theorems used without proof (e.g. Slutsky) are said to be out of scope.
