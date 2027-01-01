@@ -32,6 +32,7 @@ management and GitHub Actions for CI build checks and GitHub Pages publishing.
 - `.github/workflows/pr-build.yml` — stub that calls the reusable build workflow of `febse/course-workflows` (renders the book on every PR to `main`).
 - `.github/workflows/publish.yml` — stub that calls the reusable publish workflow of `febse/course-workflows` (renders and publishes to GitHub Pages on push to `main`). Quarto version and options are inputs there.
 - `pyproject.toml` / `environment.yml` — Python dependencies (uv / conda).
+- `.vscode/extensions/accept-marked-changes/` — copy of [febse/accept-marked-changes](https://github.com/febse/accept-marked-changes) v0.1.0, which accepts changes marked with `(YYY)` (Ctrl+Alt+Y). It is not on the Marketplace, so VS Code recommends it from this folder. Do not edit it here.
 
 ## Project Rules
 
