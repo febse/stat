@@ -1,0 +1,39 @@
+{
+  "name": "accept-marked-changes",
+  "displayName": "Accept Marked Changes",
+  "description": "Accept inline changes written as (YYY) *old* **new** in notebooks, Quarto and Markdown files.",
+  "version": "0.1.0",
+  "publisher": "febse",
+  "private": true,
+  "repository": { "type": "git", "url": "https://github.com/febse/accept-marked-changes.git" },
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Notebooks", "Other"],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      {
+        "command": "acceptMarkedChanges.accept",
+        "title": "Accept Marked Change (YYY)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "acceptMarkedChanges.accept",
+        "key": "ctrl+alt+y",
+        "when": "editorTextFocus && !editorReadonly",
+        "args": { "target": "cursor" }
+      },
+      {
+        "command": "acceptMarkedChanges.accept",
+        "key": "ctrl+alt+y",
+        "when": "notebookEditorFocused && !inputFocus",
+        "args": { "target": "cells" }
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test",
+    "package": "npx --yes @vscode/vsce package --skip-license"
+  }
+}
